@@ -1,0 +1,18 @@
+page	board	line	cell	print	meant	why
+A042	1	7	6	{18}	{28}	4 times 7; a rod is missing
+A053	2	2	2	{4}	{5}	the text has 5589; a rod is missing
+A059	2	1	1	{2}	{3}	the question and the text have 360
+B023	1	8	1	二	三	twice 192 is 384
+B024	1	1	5	二	三	the series is 3, 12, 48
+B102	2	3	4	一¬	七¬	the remainder at this step
+B102	2	6	3	一	八	the remainder is 0.896
+B102	2	10	4	三	八	the remainder is 508.8
+B102	2	11	2	一	五	the remainder is 508.8
+B102	2	13	4	三	二	the remainder is 5424
+B102	2	14	3	五¬	七¬	60 less 3 is 57
+B116	2	3	5	六	一六	4 times 4
+B116	2	3	10	八	八一	9 times 9
+B126	4	5	2	卅八	廿八	the sums, and 38 stands already in the third row
+B126	2	6	6	卅一	卅三	the sums, and 31 stands already in the second row
+B130	2	8	5	.	一	the sums; left out in the print
+B131	2	10	7	三十	卅一	the sums, and 30 stands beside it
