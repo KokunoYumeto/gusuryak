@@ -2,6 +2,8 @@
 
 [PDF, Chinese and English](gusuryak-zh-en.pdf), 205 pages
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Choi_Seok-jeong_Gusuryak_original_and_English.epub) (EPUB, 0.6 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Choi_Seok-jeong_Gusuryak_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 Choi Seok-jeong (최석정, 崔錫鼎, 1646–1715) was several times chief minister of Korea. In this book he goes through the whole of mathematics as it was known around him and puts it in one order, the order of the *Changes*: every calculation is a proportion of four numbers, and the four are sun, moon, stars, and the starless sky; three are given, and the fourth is hidden. Adding is yang, taking away is yin. From there he goes on to roots, right triangles, series, and equations. He tells how to lay out counting rods, how to write a multiplication on a lattice, how the abacus and Napier's strips work, and at the end he makes squares and circles of numbers, many of them his own.
 
 This is the whole book, in Chinese, in which learned books were written in Korea, and in English, with all its boards, tables, drawings, and charts. We know of no older English translation.
