@@ -60,6 +60,12 @@ From the woodblock print in two volumes in the National Library of Korea (contro
 
 Start from `passages.jsonl`. Make a glossary in your language from `glossary.tsv` and `quotations.tsv`, put it in place of ours in [the instruction](translation-20261228/instruction.txt), and change the name of the language there. Give the translator whole chapters, through a batch API if there is one. Then compare every passage with the Chinese, and every number with the calculation.
 
+## The word list, and an invitation to check it
+
+The words were chosen before the translation and stand in [`glossary.tsv`](glossary.tsv). It does not stand alone: [the Chinese words of all our books side by side](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/chinese.md) shows where the same word occurs in several of them, what each has for it, and why, where they differ. The old sentences that show what the words meant are in [`quotations.tsv`](quotations.tsv).
+
+Nobody behind these editions is an expert on the language. They were made by a person who checks whether things make sense, and by AI models that know something about the language and about the mathematics. If you know better, please tell us in an [issue](https://github.com/KokunoYumeto/gusuryak/issues): a word that is wrong or should be chosen differently, a mistake, a better way to do this. One line is enough.
+
 ## Rights
 
 The work is in the public domain. Where we hold rights in the AI-produced transcription, punctuation, translation, drawings, and typesetting, they are dedicated to the public domain under [CC0 1.0](LICENSE). The outlines in `reader/glyphs.tex` come from the fonts Noto Serif CJK (SIL Open Font License 1.1, whole text at the top of the file) and Jigmo (CC0). This edition is published for educational, non-profit purposes, and we claim no rights we do not hold. If you hold rights in this work and object to its publication here, please open an [issue](https://github.com/KokunoYumeto/gusuryak/issues) and we will take it down.
