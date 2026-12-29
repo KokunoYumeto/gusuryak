@@ -18,6 +18,7 @@ G = [
 ]),
 ('Heaven, earth, and number', [
  ('道/器', 'the Way; tool', 'In the Changes: what is above form and what has form. The rods, the compass, and the scales are 器.'),
+ ('天/地', 'heaven; earth', 'The pair of the Changes, which Choi counts with: heaven one, earth two. Heaven is no deity here: the Shuowen has 天，顛也，至高無上, the top, the highest, with nothing above it, and Zhu Xi on Analects 3.13 has 天即理也, heaven is the pattern of things.'),
  ('太極/太一', 'the Great Ultimate; the Great One', ''),
  ('兩儀', 'the two modes', 'Yin and yang.'),
  ('四象', 'the four images', 'What the two modes give when each is divided again. Choi orders all methods of reckoning by them.'),
