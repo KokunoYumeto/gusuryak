@@ -1,6 +1,6 @@
 # 九數略 · *Gusuryak*, Outline of the Nine Numbers, by Choi Seok-jeong (about 1700)
 
-[PDF, Chinese and English](gusuryak-zh-en.pdf), 206 pages
+[PDF, Chinese and English](gusuryak-zh-en.pdf), 207 pages
 
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Choi_Seok-jeong_Gusuryak_original_and_English.epub) (EPUB, 0.6 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Choi_Seok-jeong_Gusuryak_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
@@ -8,7 +8,7 @@ Choi Seok-jeong (최석정, 崔錫鼎, 1646–1715) was several times chief mini
 
 This is the whole book, in Chinese, in which learned books were written in Korea, and in English, with all its boards, tables, drawings, and charts.
 
-**Earlier translations.** The whole book has been put into Korean, by Jeong Hae-nam and Heo Min (2006). Some charts of its last part are explained in English and Korean in [gusuryak-translation](https://github.com/gg582/gusuryak-translation), a project by gg582 (2026); we read those texts beside ours and beside the print. We know of no older English translation of the whole.
+**Earlier translations.** The whole book has been put into Korean, by Jeong Hae-nam and Heo Min (2006). Its opening paragraphs and parts of the remarks on three of the last squares are in English in a paper by Liu Guan-Ming and Ying Jia-Ming ([2026](https://doi.org/10.14477/jhm.2026.39.3.037)). Some charts are explained in English and Korean in [gusuryak-translation](https://github.com/gg582/gusuryak-translation), a project by gg582 (2026). We read the paper and the texts of the project beside ours and beside the print; they agree, and the book says where words differ. We know of no older English translation of the whole.
 
 Some places to begin with, by the numbers in the margin of the PDF:
 
