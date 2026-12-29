@@ -104,7 +104,7 @@ def items(w):
         e = re.sub(r'\[this edition: [^\[\]]*\]', lambda m: '{\\zhsmall %s}' % m[0], e)
         if x['kind'] == 'V': e = e.replace(' / ', '\\unskip\\hfil\\break ' if e.count(' / ') < 17 else '\\Gap ')
         z = re.sub('　', '\\\\Gap ', small(s)).replace('¶', '\\par '); e = re.sub(r'\s*\\Com\{', r' {\\zhsmall ', e).replace(' / ', '\\Gap ').replace('¶', '\\par ')
-        return put(z, Z, '⟪(\\d+)⟫'), put(e, E, r'\{\{S(\d+)\}\}')
+        return put(z.replace('⟫⟪', '⟫\\hskip .7em ⟪'), Z, '⟪(\\d+)⟫'), put(e, E, r'\{\{S(\d+)\}\}')
     def split(z, e):
         """a heading and the small print behind it"""
         i, k = z.find('{\\zhsmall'), e.find('{\\zhsmall'); a = (z, e, '', '') if i < 1 else (z[:i].strip(), e[:k].strip() if k > 0 else e, z[i:], e[k:] if k > 0 else '')

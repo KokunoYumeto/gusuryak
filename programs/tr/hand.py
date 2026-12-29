@@ -37,6 +37,16 @@ WHOLE = [
  (688, '6-by-6 Chart \\Com{111 down and across} / Yin Chart \\Com{666 in all}', L), (689, 'Chart of the Number of the Expansion. \\Com{175 down and across.} / Yin Chart. \\Com{1,225 in all.}', L),
 ]
 E = [
+ (436, 'the middle term. {{S1}}{{S2}}{{S3}} If you', 'the middle term ({{S1}}; {{S2}}; {{S3}}). If you', 'a row of numbers in small print stands in brackets, and groups are divided'),
+ (436, 'the 2 in the middle. {{S4}} In every case', 'the 2 in the middle ({{S4}}). In every case', 'a row of numbers in small print stands in brackets, and groups are divided'),
+ (445, 'to get the total. {{S1}} With 10 terms', 'to get the total ({{S1}}). With 10 terms', 'a row of numbers in small print stands in brackets, and groups are divided'),
+ (446, 'to get the total. {{S1}} For example', 'to get the total ({{S1}}). For example', 'a row of numbers in small print stands in brackets, and groups are divided'),
+ (447, 'to get the total. {{S1}} For example', 'to get the total ({{S1}}). For example', 'a row of numbers in small print stands in brackets, and groups are divided'),
+ (451, 'the first day’s amount. {{S1}}', 'the first day’s amount ({{S1}}).', 'a row of numbers in small print stands in brackets, and groups are divided'),
+ (452, 'to get the last. {{S1}}', 'to get the last ({{S1}}).', 'a row of numbers in small print stands in brackets, and groups are divided'),
+ (454, 'to get each term. {{S1}} The total', 'to get each term ({{S1}}). The total', 'a row of numbers in small print stands in brackets, and groups are divided'),
+ (468, 'For example, {{S1}} take these 7 terms.', 'For example, take these 7 terms: {{S1}}.', 'a row of numbers in small print stands in brackets, and groups are divided'),
+ (517, 'what is the last term? {{S1}}', 'what is the last term? ({{S1}})', 'a row of numbers in small print stands in brackets, and groups are divided'),
  (19, 'squares with a compass,', 'squares with a square' + t('the print repeats 䂓, compass, where 矩, square, is meant') + ',', S),
  (61, 'divide 28, it makes 3;', 'divide 28' + t('24') + ', it makes 3;', S),
  (76, 'multiplying by one digit, adding, and multiplication. The 3 methods of division are returning, subtraction, and division.', 'multiplying by one digit, adding, and multiplication proper. The 3 methods of division are returning, subtraction, and division proper.', M),
