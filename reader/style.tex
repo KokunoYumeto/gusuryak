@@ -30,7 +30,7 @@ pdfauthor={Choi Seok-jeong (1646–1715)},pdfdisplaydoctitle=true,pdfstartview=F
 \makeatother
 \newcommand{\ZhSize}{\fontsize{12}{19.5}\selectfont\lineskiplimit=1pt \lineskip=4pt\relax}
 \newcommand{\zhsmall}{\fontsize{10.3}{19.5}\selectfont\color{black!75}\NoteGroup}
-\newcommand{\EnSize}{\fontsize{10.4}{13.6}\selectfont}
+\newcommand{\EnSize}{\fontsize{10.7}{15.4}\selectfont}
 \newcommand{\UnitNo}[2]{\leavevmode\AtKey{u-#1}\llap{\normalfont\sffamily\scriptsize\color{Ochre}#2\hskip 8pt}}
 \newcommand{\Chapter}[5]{\par\addvspace{34pt plus 6pt}\Needspace{16\baselineskip}\marks\ChapterMarks{\unexpanded{#5}}{\noindent\VolumeMark\gdef\VolumeMark{}\Drop{ch-#1}{\ChLevel}{#4}{\fontsize{21}{27}\selectfont\color{Ink}\textbf{#2}\par}\nobreak\vskip 3pt\noindent{\LARGE\color{Ink}\raggedright #3\par}}\nobreak\vskip 7pt\Rule\nobreak\vskip 9pt\relax}
 % the three volumes: \Volume{no}{Chinese}{English}{name in the bookmarks} waits for the next chapter and stands above its heading; \Gap is the gap between the entries of a table or the lines of a verse
@@ -74,7 +74,7 @@ pdfauthor={Choi Seok-jeong (1646–1715)},pdfdisplaydoctitle=true,pdfstartview=F
 \newcommand{\Rods}[1]{\mbox{\RodPlace=0\relax\@tfor\Rod@d:=#1\do{\advance\RodPlace1\relax}\@tfor\Rod@d:=#1\do{\advance\RodPlace-1\relax\ifodd\RodPlace\RodFlat{\Rod@d}\else\RodUp{\Rod@d}\fi}}}
 \makeatother
 \setlength\parindent{0pt}\setlength\emergencystretch{4em}
-\widowpenalty=3000 \clubpenalty=3000 \raggedbottom
+\widowpenalty=10000 \clubpenalty=10000 \raggedbottom
 % ---- counting-rod expressions. \Tian{1;-680元;96000}: the rows from the highest power down; 元 or 太 beside its row; a stroke through the last digit that is not 0
 % makes the row negative; a point stands after the units of a fraction. The digits are drawn once and used as forms; copied text gives the figures.
 \newdimen\TU \TU=1.4pt
@@ -168,7 +168,7 @@ pdfauthor={Choi Seok-jeong (1646–1715)},pdfdisplaydoctitle=true,pdfstartview=F
 \makeatother
 % two drawings or tables beside one another, or one under the other when the line is too short; #3 the title, #4 a remark
 \newsavebox{\BdA}\newsavebox{\BdB}\newcommand{\BdCap}[1]{\nobreak\vskip 6pt{\centering\small\interlinepenalty10000\leavevmode\color{Ink}#1\par}}
-\newcommand{\Boards}[4]{\par\nobreak\vskip 10pt plus 2pt\sbox\BdA{#1}\sbox\BdB{#2}\Needspace{\dimexpr\ht\BdA+\dp\BdA+3\baselineskip\relax}%
+\newcommand{\Boards}[4]{\par\nobreak\vskip 10pt plus 2pt\sbox\BdA{#1}\sbox\BdB{#2}\ifdim\wd\BdA>\linewidth\sbox\BdA{\resizebox{\linewidth}{!}{\usebox\BdA}}\fi\ifdim\wd\BdB>\linewidth\sbox\BdB{\resizebox{\linewidth}{!}{\usebox\BdB}}\fi\Needspace{\dimexpr\ht\BdA+\dp\BdA+3\baselineskip\relax}%
  \ifdim\wd\BdB>0pt \ifdim\dimexpr\wd\BdA+\wd\BdB+14pt\relax<\linewidth \noindent\hbox to\linewidth{\hfil\usebox\BdA\hfil\hfil\usebox\BdB\hfil}%
   \else \noindent\hbox to\linewidth{\hfil\usebox\BdA\hfil}\par\nobreak\vskip 9pt\noindent\hbox to\linewidth{\hfil\usebox\BdB\hfil}\fi\else \noindent\hbox to\linewidth{\hfil\usebox\BdA\hfil}\fi\par
  \def\BdT{#3}\def\BdR{#4}\ifx\BdT\empty\ifx\BdR\empty\else\BdCap{\color{black!75}#4}\fi\else\ifx\BdR\empty\BdCap{#3}\else\BdCap{#3. \color{black!75}#4}\fi\fi\vskip 4pt plus 2pt}

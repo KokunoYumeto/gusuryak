@@ -1,6 +1,6 @@
 # 九數略 · *Gusuryak*, Outline of the Nine Numbers, by Choi Seok-jeong (about 1700)
 
-[PDF, Chinese and English](gusuryak-zh-en.pdf), 207 pages
+[PDF, Chinese and English](gusuryak-zh-en.pdf), 219 pages
 
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Choi_Seok-jeong_Gusuryak_original_and_English.epub) (EPUB, 0.6 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Choi_Seok-jeong_Gusuryak_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 

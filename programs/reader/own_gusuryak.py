@@ -17,7 +17,7 @@ VOLS = {12: ('九數略甲', 'Part A'), 177: ('九數略乙', 'Part B'), 425: ('
 HAND = '〇一二三四五六七八九'
 MACROS = draw.macros() + r"""% two drawings or tables beside one another, or one under the other when the line is too short; #3 the title, #4 a remark
 \newsavebox{\BdA}\newsavebox{\BdB}\newcommand{\BdCap}[1]{\nobreak\vskip 6pt{\centering\small\interlinepenalty10000\leavevmode\color{Ink}#1\par}}
-\newcommand{\Boards}[4]{\par\nobreak\vskip 10pt plus 2pt\sbox\BdA{#1}\sbox\BdB{#2}\Needspace{\dimexpr\ht\BdA+\dp\BdA+3\baselineskip\relax}%
+\newcommand{\Boards}[4]{\par\nobreak\vskip 10pt plus 2pt\sbox\BdA{#1}\sbox\BdB{#2}\ifdim\wd\BdA>\linewidth\sbox\BdA{\resizebox{\linewidth}{!}{\usebox\BdA}}\fi\ifdim\wd\BdB>\linewidth\sbox\BdB{\resizebox{\linewidth}{!}{\usebox\BdB}}\fi\Needspace{\dimexpr\ht\BdA+\dp\BdA+3\baselineskip\relax}%
  \ifdim\wd\BdB>0pt \ifdim\dimexpr\wd\BdA+\wd\BdB+14pt\relax<\linewidth \noindent\hbox to\linewidth{\hfil\usebox\BdA\hfil\hfil\usebox\BdB\hfil}%
   \else \noindent\hbox to\linewidth{\hfil\usebox\BdA\hfil}\par\nobreak\vskip 9pt\noindent\hbox to\linewidth{\hfil\usebox\BdB\hfil}\fi\else \noindent\hbox to\linewidth{\hfil\usebox\BdA\hfil}\fi\par
  \def\BdT{#3}\def\BdR{#4}\ifx\BdT\empty\ifx\BdR\empty\else\BdCap{\color{black!75}#4}\fi\else\ifx\BdR\empty\BdCap{#3}\else\BdCap{#3. \color{black!75}#4}\fi\fi\vskip 4pt plus 2pt}
@@ -49,7 +49,7 @@ def standin(s):
 def table(z, e):
     """the two tables as LaTeX; the last cell of a row that has fewer cells than the table runs through to its end"""
     out, raw = [], []
-    for lang, s, big, sm in (('z', z, 3.9, 3.35), ('e', e, 1.62, 1.62)):
+    for lang, s, big, sm in (('z', z, 3.9, 3.35), ('e', e, 1.72, 1.72)):
         T = [[c.strip() for c in r.split('|')] for r in s.split('‖')]; n = max(map(len, T)); one = [r for r in T if len(r) == 1 and n > 1]
         def width(c): t = re.sub(r'\\RodInt\{\d+\}', '四四' if lang == 'z' else 'four', c); a = re.sub(r'\{\\Tab\w+ [^}]*\}', '', t); b = ''.join(re.findall(r'\{\\Tab\w+ ([^}]*)\}', t)); return len(re.sub(r'\\\w+|[{}]', '', a)) * big + len(b) * sm
         T0, W0 = T, (lambda c, width=width: width(re.sub(r'〔([^〔〕]*)〕' if lang == 'z' else r'\\Com\{([^{}]*)\}', r'{\\TabSm \1}', c))); T = [[re.sub(r'〔([^〔〕]*)〕' if lang == 'z' else r'\\Com\{([^{}]*)\}', r'{\\Tab%s \1}' % ('Sm' if lang == 'z' else 'Se'), c) for c in r] for r in T]
@@ -57,7 +57,7 @@ def table(z, e):
         for r in T0:      # a cell that runs through may still need more room than the columns under it have
             if len(r) < n: k = len(r) - 1; q = min(W0(r[k]), 78) - sum(w[k:]) - 4.6 * (n - 1 - k); w[-1] += max(q, 0)
         out.append([T, w, n]); raw.append((T0, W0))
-    room = 168 - 8; a, b = (sum(o[1]) + 4.6 * (o[2] - 1) for o in out)
+    room = 160 - 8; a, b = (sum(o[1]) + 4.6 * (o[2] - 1) for o in out)
     def fit(o, W):      # the widest columns are broken until the table is no wider than W
         T, w, n = o[:3]; w = list(w); lim = [None] * n
         while sum(w) + 4.6 * (n - 1) > W:
@@ -72,13 +72,13 @@ def table(z, e):
                 W = sum(q if q is not None else v for q, v in zip(lim[j:], w[j:])) + 4.6 * (n - 1 - j) if j == len(r) - 1 and len(r) < n else (lim[j] or 1e9); m = max(m, -(-o[3](c) // (W * .93)))
             Q += m * h
         return Q
-    for o_, (T0, W0) in zip(out, raw): o_.append(lambda c, W0=W0, big=3.9 if W0 is raw[0][1] else 1.62: len(re.sub(r'\\\w+|[{}]', '', c)) * (3.6 if big > 2 else 1.6))
+    for o_, (T0, W0) in zip(out, raw): o_.append(lambda c, W0=W0, big=3.9 if W0 is raw[0][1] else 1.72: len(re.sub(r'\\\w+|[{}]', '', c)) * (3.6 if big > 2 else 1.7))
     if a + b <= room: la, lb = [None] * out[0][2], [None] * out[1][2]
     elif a <= 74: la, lb = [None] * out[0][2], fit(out[1], room - a)
-    elif max(a, b) <= 166 and b > 95 and out[0][2] > 4: la, lb = [None] * out[0][2], [None] * out[1][2]      # one under the other
-    else: la, lb = fit(out[0], 66), fit(out[1], 92)
+    elif max(a, b) <= 158 and b > 95 and out[0][2] > 4: la, lb = [None] * out[0][2], [None] * out[1][2]      # one under the other
+    else: la, lb = fit(out[0], 63), fit(out[1], 87)
     if any(la + lb) and out[1][2] > 2:      # three columns or more: one under the other, unless that is much higher
-        na, nb = fit(out[0], 164), fit(out[1], 164)
+        na, nb = fit(out[0], 156), fit(out[1], 156)
         if high(out[0], na, 16.4) + high(out[1], nb, 12.6) + 10 <= 1.6 * max(high(out[0], la, 16.4), high(out[1], lb, 12.6)): la, lb = na, nb
     R_ = []
     for (T, w, n, _), lim, f, (T0_, W0_) in ((out[0], la, '\\TabZh', raw[0]), (out[1], lb, '\\TabEn', raw[1])):
@@ -122,7 +122,7 @@ def items(w):
             else: a, b, c, r = draw.draw(k); raw = '\\Boards{%s}{%s}{%s}{%s}\n' % (a.tex(), b.tex() if b else '', classics.tidyen(c or ''), classics.tidyen(' '.join(r)))
             t = token(raw); w['places'][k] = None
             if cur is None: new('', '')
-            if after: h = 45 if k in V else a.height() if not b else max(a.height(), b.height()) if a.width() + b.width() + 5 < 165 else a.height() + b.height() + 4; w['need'][cur[1]] = '%dmm' % min(h + 34, 226)      # the heading stays with its drawing
+            if after: h = 45 if k in V else a.height() if not b else max(a.height(), b.height()) if a.width() + b.width() + 5 < 160 else a.height() + b.height() + 4; w['need'][cur[1]] = '%dmm' % min(h + 34, 226)      # the heading stays with its drawing
             cur[2] += t; cur[3] += t; w['places'][k] = cur[1]; after = False; continue
         if x['kind'] == 'X': continue
         u, k = x['u'], x['kind']; z, e = conv(x)
