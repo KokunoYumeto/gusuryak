@@ -1,0 +1,237 @@
+request	paragraph	kind	Chinese	English	remark
+gusuryak_01	P0002	term	之分約法	Rules for Fractions in Brief	The heading covers the set of fraction rules; 約 here is read as “in brief.”
+gusuryak_01	P0019	term	黃鍾	the Yellow Bell	The fundamental pitch standard and the pipe that embodies it.
+gusuryak_01	P0019	term	十二辰	all 12 stations	The cyclical stations are counted here starting with the initial 1, before any tripling.
+gusuryak_01	P0019	slip	䂓圜䂓方	draw circles with a compass and squares with a compass	The text repeats 䂓, the compass, where the usual formula has 矩, the square, the second time.
+gusuryak_01	P0021	term	豆、區、釜、鍾、庾、秉	du, gu, bu, jong, yu, and byeong	Old units of capacity. The du written 豆 is distinct from the du written 斗.
+gusuryak_01	P0022	term	稱	ching	A unit of weight with different values in the two usages given here.
+gusuryak_01	P0023	term	君	the ruler	The principal unit in which an amount is stated.
+gusuryak_01	P0024	term	微、纖、沙、塵、埃、渺、漠	mi, seom, sa, jin, ae, myo, and mak	Successive decimal subdivisions below the hol. The sa written 沙 is distinct from the sa written 絲.
+gusuryak_01	P0027	term	散數	loose numbers	Here these are miscellaneous example values. In P0062 they are products or quotients set against the nine basic numbers.
+gusuryak_01	P0029	term	二萬	20,000	The unit of ten-thousands is understood in this entry: 20,000 of them make 2 eok.
+gusuryak_01	P0034	term	斤下留两法	the method for keeping nyang below geun	A method for reckoning with both units when 16 nyang, not 10, make a geun.
+gusuryak_01	P0048	term	一握	one handful	A counted bundle of rods, not a variable handful.
+gusuryak_01	P0053	term	行筭	ordinary reckoning	The everyday name given here to adding and taking away together.
+gusuryak_01	P0061	slip	除二十八為三	divide 28, it makes 3	In the row with 8 as the divisor, the dividend should be 24, not 28.
+gusuryak_01	P0062	term	不盡	fail to terminate	The decimal expansion runs on without ending; the distinction is not between whole and fractional quotients.
+gusuryak_01	P0072	term	合數	Products	The numbers produced by pairing factors, not composite numbers in the modern sense.
+gusuryak_01	P0074	term	呂	the answering pipe	The yin series of pitches or pipes, paired with the yang series, 律.
+gusuryak_02	P0076	term	開物、閉物	open things up; close things down	In Shao Yong’s account, the world of things opens up and closes down at particular stages of the cosmic cycle.
+gusuryak_02	P0078	slip	姑設二題	Let us set out 2 problems for now	Three multiplication problems follow.
+gusuryak_02	P0080	term	零對零	units with units	Here 零 names the units place, not the digit zero.
+gusuryak_02	P0080	term	如	makes	In a multiplication call, this word signals a single-digit result; see P0106.
+gusuryak_02	P0080	slip	下二筭	Put 2 rods	The call gives 3, and 3 rods in the hundreds place are needed for the stated 300.
+gusuryak_02	P0090	term	卦	figure	Each figure here has six lines and is what is commonly called a hexagram.
+gusuryak_02	P0100	term	三才	the three powers	Heaven, earth, and humanity, represented by the three rows.
+gusuryak_02	P0104	term	九囙	the nine single-digit multiplications	The cases for multipliers 1 through 9, named in parallel with the nine returns.
+gusuryak_02	P0104	term	上乗、下乗	multiplying upward; multiply downward	The names distinguish where the product is laid relative to the digit being worked. P0109 shows the downward layout.
+gusuryak_02	P0106	term	每下	below the “per” unit	The “per” unit is the unit of the original number, as in lines per figure or du per seok.
+gusuryak_02	P0113	slip	两下錢位得百數	the jeon place below the nyang gives the hundreds	The place rule refers to nyang and jeon, but the problem being reversed counts money in mun.
+gusuryak_02	P0113	slip	併得七萬四千五百二十，合問	The total is 74,520. This agrees with the question.	The product is correct for 216 × 345, but the reversal leaves out the 69 mun remainder and does not recover the 74,589 mun of P0096.
+gusuryak_02	P0115	slip	實首三十	the leading 30 of the dividend	The leading part of 360 is 300, not 30.
+gusuryak_02	P0117	term	定身除	dividing with the body fixed	The trial quotient is fixed as the body before the subtraction is made with the remaining digit of the divisor.
+gusuryak_02	P0124	slip	元數减一，存一十	you have taken 1 from the original number, leaving 10	After two additions the original 12 has gone down by 2, not 1.
+gusuryak_02	P0127	slip	千六两	1,006 nyang	The rate is 16 nyang to 1 geun, as in P0126.
+gusuryak_02	P0127	slip	二百斤	200 geun	Three rods in the hundreds place give 300 geun.
+gusuryak_02	P0135	slip	二介二十一	2 lots of 21	The complement of 69 is 31 in this step as in the preceding one.
+gusuryak_02	P0141	term	陰陽筭	yin-yang reckoning	The name refers to the pairing of even with yin and odd with yang in this method.
+gusuryak_02	P0142	doubt	咨呼	Then call	咨 is unusual here, and may be a misprint for 次, “then.”
+gusuryak_02	P0146	term	下損	loss below	Yang Hui’s name for a method of multiplication by subtraction.
+gusuryak_02	P0146	term	混歸	mixed returning	Yang Hui’s name for a method of returning that works by addition.
+gusuryak_02	P0146	term	開方式	root-extraction layout	The layout of rods for what is literally called “opening the square.”
+gusuryak_02	P0147	term	股	term	An item of numerical information used to solve a problem.
+gusuryak_03	P0149	term	奇零	remainder	An amount left over in division, or a fractional part, not necessarily an odd number.
+gusuryak_03	P0149	term	平分	averaging fractions	The older method adds the fractions and shares their sum equally.
+gusuryak_03	P0160	doubt	子母各乗，如乗法而一	multiply the numerators and denominators separately and divide as in the multiplication rule	This first formulation does not say whether turning the divisor upside down is taken for granted.
+gusuryak_03	P0160	term	重零	double remainder	A remainder with both a whole part and a fractional part still to be shared, as in the last example of P0161.
+gusuryak_03	P0160	doubt	丂約則約之	Reduce it if it can be reduced.	丂 is unclear; the conditional parallels 可約者約之 in P0155.
+gusuryak_03	P0161	slip	次子一	the next numerator, 1	The next numerator is 2. Multiplying 120 by 2 and dividing by 3 gives the stated 80.
+gusuryak_03	P0161	slip	四分一之二	2 of 4 parts of that 1	The next step treats the numerator here as 3, and the working also uses 3 rather than 2.
+gusuryak_03	P0161	doubt	丂是	This comes to	The force of 丂 is unclear; what follows is the stated result.
+gusuryak_03	P0161	slip	六除三之二	divide 2/3 by 6	The working gives the result of dividing 6 by 2/3, the reverse of the instruction as written.
+gusuryak_03	P0161	slip	一十四六一十八	14 6 18	The middle 六 appears to stand in error for the fraction marker 之. The stated reduction confirms 18/14.
+gusuryak_03	P0168	slip	其五之二	What is 2/5 of it?	The answer and check use 3/5. The fraction asked for, 2/5 of 30, gives 12.
+gusuryak_03	P0168	term	對乗	multiply the paired terms	Multiply the terms that face one another. In division, the divisor is first turned upside down.
+gusuryak_03	P0174	slip	以小除大，其所除得數即是也	Divide the larger by the smaller; the quotient is what you want.	This gives the reciprocal of the fraction sought. The first example uses the quotient as a denominator; the second divides the smaller by the larger.
+gusuryak_03	P0175	slip	以五之三除此三之二	divide this 2/3 by 3/5	The stated 9/10 comes from dividing 3/5 by 2/3, not the other way around.
+gusuryak_03	P0176	term	化法	conversion	The rule expresses a quantity in a new subdivision of the unit.
+gusuryak_03	P0176	slip	此四之二者	this 2/4	The question first gives 3/4, and the working converts 3/4 to 9/12.
+gusuryak_03	P0176	doubt	四介九	4 goes into it 9 times.	The calculation calls for dividing 36 by 4 to get 9; the use of 介 is unclear.
+gusuryak_03	P0176	slip	得整二數	That gives 2 whole units	24 divided by 7 gives 3 whole units, as the multiplication rhyme and the following comment both indicate.
+gusuryak_03	P0176	term	刻	gak	A division of the day: 1/100 in the Chinese reckoning here and 1/96 in the Western reckoning.
+gusuryak_04	P0180	term	股	parts	The given quantities in a problem; here the working number and the number worked on.
+gusuryak_04	P0187	term	真數	given count	The third rate before it is counted down, which determines how many additions to make.
+gusuryak_04	P0206	term	同異乗除	multiplying and dividing by the like and the unlike	Collective name for the four methods spelled out in the small print.
+gusuryak_04	P0210	term	異乗同乗	multiply by the unlike, multiply by the like	Older name for multiplying the first 3 rates together.
+gusuryak_04	P0220	term	同除異除	divide by the like, divide by the unlike	Older name for dividing the third rate by the product of the first 2.
+gusuryak_04	P0224	term	方、州、部、家	domains, provinces, divisions, houses	Nested groups of 3 in Yang Xiong’s Supreme Mystery.
+gusuryak_04	P0224	term	首、賛	head, appraisal	A head is one of the work’s 81 four-line figures; the appraisals are the texts for its 9 positions.
+gusuryak_04	P0233	slip	以以十二斤為準表	use use 12 geun as the gauge	The character 以 is printed twice.
+gusuryak_04	P0242	term	約法	reduction	Here a common factor is canceled from the first rate and either the second or the third.
+gusuryak_04	P0247	term	八成金、九成金、足色	gold at 80% purity, gold at 90% purity, pure gold	Each 成 is a tenth of full fineness. P0248 multiplies tens of nyang by tenths of full fineness.
+gusuryak_04	P0250	slip	一尺九寸、七十六寸	1 cheok and 9 chon; 76 chon	The new bottom is 11 chon wider than the top, giving a new height of 44 chon. The 19 chon used here is the decrease in bottom width, so 76 chon is the decrease in height.
+gusuryak_04	P0254	term	母銀、子銀	principal, interest	Literally “mother silver” and “child silver”: the capital and what it yields.
+gusuryak_04	P0257	term	鵝氄	Goose Down	The name of the cloth is translated literally; 氄 means fine down.
+gusuryak_04	P0259	term	歸整	write it with a whole part	Express an improper fraction as a mixed number.
+gusuryak_04	P0269	slip	十三丈五尺	13 jang and 5 cheok	The table gives the new total length. The increase asked for is 45 cheok.
+gusuryak_04	P0279	slip	五分日之二	2/5 of a day	The first calculation gives 3 days and 3/5 of a day, as correctly carried into the second calculation.
+gusuryak_04	P0282	term	賓、主	guest, host	The guest is the reference pair; the host is the pair whose missing member is to be found.
+gusuryak_04	P0282	term	權	counterweight	The weight on the other side of the balance from the object being weighed.
+gusuryak_04	P0282	term	五位之相得、五位之有合	the matching of the five places, the pairing of the five places	In Zhu Xi’s reading of the Changes, matching puts 1 with 2, 3 with 4, and so on; pairing joins 1 with 6, 2 with 7, and so on.
+gusuryak_05	P0283	doubt	股數無定	there is no fixed number of quantities	股 denotes a component quantity; it is unclear whether 數 counts the components or refers to their values.
+gusuryak_05	P0286	term	自乗	self-multiplication	The two factors are the same.
+gusuryak_05	P0297	slip	四而	divide by 4	The usual formula 四而一 is cut short here.
+gusuryak_05	P0304	term	自除	self-division	The divisor equals the quotient, not the dividend.
+gusuryak_05	P0304	term	開方	root extraction	The term covers both square and cube roots here.
+gusuryak_05	P0311	term	三十七步五分	37 bo 5 pun	Here the pun are tenths of a bo: the entry is 37.5 bo.
+gusuryak_05	P0315	doubt	□直田	□ a rectangular field	The missing character is likely 如, “as for.”
+gusuryak_05	P0326	term	積分	in fractional units	358 counts units of 1/7 cheok along the side, not units of area.
+gusuryak_05	P0330	slip	續商一步	Let the next quotient digit give 1 bo.	In the first problem above, the next quotient digit gives 2 cheok, not 1 bo.
+gusuryak_05	P0330	term	釋鎖門	Opening the Locks	The chapter on root extraction in the Introduction.
+gusuryak_05	P0333	term	中率	middle rate	A target value against which to take differences, such as the price set in P0353.
+gusuryak_05	P0335	term	宗	group	A set of quantities handled together, even if it contains just one individual mother.
+gusuryak_05	P0336	term	子銀、母銀	child silver; mother silver	The child is the profit to be shared; the mother is the capital put up.
+gusuryak_05	P0339	term	子錢	child money	The share of interest that goes with each person’s principal.
+gusuryak_05	P0346	slip	乙十可知	B’s is evidently 10	The first row gives B’s grade as 11, the value used in this proportion.
+gusuryak_05	P0347	doubt	四母所得之數，非但以四遞加，四母所出之原亦以四遞加	not only do the numbers obtained for the 4 mothers go up in steps of 4, but the original amounts they put up do too	The capitals themselves do not increase by 4. The paired grades differ by 4, and the share values are 10, 14, 18, and 22.
+gusuryak_05	P0350	term	三七、四六	sharing 3 to 7, sharing 4 to 6	The paired numbers specify ratios for sharing.
+gusuryak_05	P0351	slip	六十四两	64 nyang	Cubing 4 chon gives 64 cubic chon, not a weight.
+gusuryak_05	P0352	doubt	銀、金	Silver; Gold	The labels appear to name the all-silver and all-gold weights used to find the differences. The resulting volumes of 34 and 30 cubic chon are gold and silver, respectively.
+gusuryak_05	P0353	term	縮砂	sand cardamom	An aromatic amomum fruit used as a spice.
+gusuryak_05	P0355	slip	或以一十八為差積，椒、丁、桂各四，砂、魏各三	Or take 18 as the sum of the differences, with 4 each for pepper, cloves, and cassia and 3 each for cardamom and asafetida	This mixture costs 106/18 jeon per geun, not 7.
+gusuryak_05	P0365	doubt	八園	in 8 gardens	八, “8,” may be a misprint for 入, “enter,” which would give “go into a garden to pick melons.”
+gusuryak_05	P0369	term	共衰分	sharing out a common total by grades	The ordinary case in which a given total is shared among the grades, as distinct from borrowed grades.
+gusuryak_06	P0371	term	重差	double differences	The method compares 2 sightings by taking the difference between their offsets.
+gusuryak_06	P0371	term	重勾	double base	Choi’s name for the use of 2 bases in this kind of survey.
+gusuryak_06	P0373	term	通勾、通股、通弦	full base, full altitude, full hypotenuse	These are the sides of the overall sight triangle, rather than of either of the smaller figures.
+gusuryak_06	P0378	term	相多	amount of excess	Here it is the rear setback minus the front setback.
+gusuryak_06	P0381	term	容積	contained area	The area of a rectangle fitted within a figure, not a volume.
+gusuryak_06	P0381	doubt	此是勾大於勾為股，觀者股，故變詳之。	Here a base larger than the base is taken as the altitude. As you read, take it as the altitude and look closely at the change.	The wording appears damaged. The second 勾 may stand for 股, and 觀者股 is unclear. The comment seems to explain why a horizontal leg is called an altitude.
+gusuryak_06	P0381	term	表間積	area between the poles	The difference of the contained areas, equal to the gauge-pole height times the distance between the poles.
+gusuryak_06	P0381	term	餘股	remaining altitude	Yang Hui uses this for the setback from the gauge pole to the eye, even though it is horizontal.
+gusuryak_06	P0387	term	勾股矩尺	base-and-altitude square	An L-shaped rule, distinct from the sighting board called the measuring square.
+gusuryak_06	P0387	slip	以目截取辛壬股上之子，辛壬之高八尺	mark 子 on the altitude 辛壬 at the level of your eye. The height 辛壬 is 8 cheok.	The sight marks 子, but the stated height ends at 辛. The calculation then uses 辛子 for the 3-cheok difference.
+gusuryak_06	P0389	slip	乙丙為三率	乙丙 as the third	The third rate should be 乙戊, the whole distance from the observer to the object, to obtain the height above eye level.
+gusuryak_06	P0393	term	勾影、股影	shadow along the base; shadow along the altitude	These are the shadows represented by the two scales of the square.
+gusuryak_06	P0393	doubt	少者用十二，多者用一百四十四	Use 12 for the smaller value and 144 for the larger.	It is unclear what the smaller and larger values refer to. The examples use 144 for conversion between scales and 12 for calculations from a reading.
+gusuryak_06	P0394	slip	亦以二通其矩度	Likewise multiply the square’s measure by 2	432 is 3 times 144, not 2 times 144.
+gusuryak_06	P0397	slip	以矩度十二為苐一率	the square’s 12 divisions as the first rate	This should be the second rate, as the multiplication that follows shows.
+gusuryak_06	P0407	doubt	得物之高	get the height of the object	The calculation gives the rise above eye level. Unlike P0410, these instructions do not say to add the eye height measured in P0406.
+gusuryak_06	P0411	slip	丙影之較	the difference between the 丙 shadows	丙 is probably a misprint for 兩, “the 2,” since this is the difference between the 2 readings.
+gusuryak_06	P0419	slip	以矩度十二為首率，變得直影度為次率	the square’s 12 divisions as the first rate and the converted upright reading as the second	The rates are reversed for an upright reading. In the correct order they give a depth of 3 cheok, not the previous 48 cheok.
+gusuryak_07	P0427	term	遍除	dividing by steps	The heading uses 遍 where the series method is also named with 逓 or 遞.
+gusuryak_07	P0430	term	堆面	face of the pile	The first rate counts the rows laid out, not the objects in the face.
+gusuryak_07	P0430	term	併算	counts added together	The counts at the two ends make up the second rate.
+gusuryak_07	P0440	slip	七十一	71	With an inner ring of 9 and 9 more per ring, the eighth ring has 72, which gives the stated total of 325.
+gusuryak_07	P0444	slip	以五十三乗六十八，得三千六百四文	Multiply 68 by 53 to get 3,604 mun.	The comment gives the product but omits the halving required by the rule. The total is 1,802 mun.
+gusuryak_07	P0445	term	陽數	yang numbers	Here these are the odd numbers in order from 1.
+gusuryak_07	P0446	term	陰數	yin numbers	Here these are the even numbers in order from 2.
+gusuryak_07	P0449	doubt	以末區數減之	take the count in the last pen and subtract the product	The wording can also be read with the subtraction reversed; this reading follows the preceding example.
+gusuryak_07	P0451	term	子母錢	principal and interest	The principal is the mother and the interest is the child.
+gusuryak_07	P0451	term	增母	mother of the increase	Here it is the constant daily increase.
+gusuryak_07	P0456	doubt	各位總數	the total of the terms	The worked example supplies the two group totals but no separate grand total.
+gusuryak_07	P0456	doubt	前幾立後幾位	the given counts of terms at the beginning and end	The character 立 may be 位 with its left radical missing; the example uses both group sizes.
+gusuryak_07	P0456	doubt	以兩母相乗之得數為法	Multiply whatever remains by the two mothers together and use that result as the divisor.	This reads 之 as referring to the remainder, as in the worked calculation; the wording can also be read as making the product of the mothers itself the divisor.
+gusuryak_07	P0456	slip	加入三歸	add it in and divide by 3	For 3 terms, divide their sum by 3 without adding the step, as in P0457.
+gusuryak_07	P0457	slip	三歸之，得己庚共數	divide by 3 to get the sum for F and G	Dividing the sum of the 4 terms by 2 gives the middle pair’s sum. Dividing by 4 gives the mean, to which the half-step should be applied.
+gusuryak_07	P0462	doubt	即□之	Then □ the result.	The gap likely stands for 半, “halve,” since the next instruction uses the halved number.
+gusuryak_07	P0463	slip	一千五百二十个	1,520 jars	153 multiplied by 10 gives 1,530.
+gusuryak_07	P0464	term	遍母	mother at every step	The fixed number added at each step.
+gusuryak_07	P0464	slip	二為首	Start with 2	A doubling series with second term 6 would start with 3.
+gusuryak_07	P0465	term	倍一約之	keep halving	Each forward step adds one extra copy of the number; each backward step therefore divides it by 2.
+gusuryak_07	P0466	slip	中一數	the single middle term	With 4 terms there are 2 middle terms. The commentary multiplies them both.
+gusuryak_07	P0468	slip	一百二十七位之細數	the sum of the 127 terms	127 is the sum of the 7 terms, not their count.
+gusuryak_07	P0469	term	二八衰分法	the method of sharing by grades of 2 to 8	The ratio of the larger share to the smaller is the factor of the series: 4 here and 1 1/2 in the next case.
+gusuryak_07	P0484	term	倍位；實位	doubling positions; actual term count	The doubling layout labels the first term 0; counting the terms themselves starts at 1.
+gusuryak_07	P0484	doubt	本位後再管十位	count 10 more terms beyond it	The square before subtraction is term 19, ten places beyond term 9. After subtraction the sum is through term 18, nine places beyond term 9.
+gusuryak_07	P0485	doubt	一十八兆四千四百六十七億	18 jo 4,467 eok	The whole-nyang figure agrees with the calculation only if jo means 10^12 here; in the preceding figure it means 10^16.
+gusuryak_07	P0485	slip	六忽	6 hol	Subtracting 1 hol changes the final digit from 6 to 5.
+gusuryak_07	P0486	term	貞則復元	returning to the beginning at the point of completion	貞 and 元 are the last and first terms of the Changes formula 元亨利貞.
+gusuryak_08	P0488	term	面數	number along the side	This is the count along a side of the pile; in the first examples it gives the last term of the series.
+gusuryak_08	P0504	doubt	滯從	with fixed appended terms	The wording is unusual; the following table specifies both an appended square and an appended edge.
+gusuryak_08	P0518	term	小乗除	short multiplication and division	Here the multiplication by 2 and division by 2 cancel, so the total need not be doubled.
+gusuryak_08	P0520	slip	六十七萬二千二百	672,200	The operations specified in the commentary give 672,300.
+gusuryak_08	P0520	slip	八百一十	810	The last pen must have a multiple of 20 head, and no whole number of pens in the stated progression gives a total of 16,800.
+gusuryak_08	P0522	doubt	以□日數	the amount for the □ day	A character is missing. The backward subtraction suggests “last.” The answer uses 4 days, but the total and daily increment do not uniquely determine that choice.
+gusuryak_08	P0524	doubt	四□以下數	the figures from 4□ down	The character after 四 is missing. 千, “thousand,” would fit the stated total in nyang.
+gusuryak_08	P0531	slip	互不察其盈虛	not check the excesses and shortfalls against each other	The wording appears corrupt. The rule in P0533 calls for cross-multiplication and distinguishes excess from shortfall.
+gusuryak_08	P0544	term	疊數盈朒	excess and lag with compounded numbers	The two trials give contributions for groups of different sizes, which must first be put on a common basis.
+gusuryak_08	P0548	term	母子盈朒	excess and lag with denominators and numerators	The trial rates are fractions of the same unknown amount.
+gusuryak_08	P0551	slip	十百二十	1,020	The numeral as printed reads “10 hundreds and 20”; half of 1,440 is 720.
+gusuryak_08	P0551	slip	加二百	Add 200	The remainder is 300, and adding 300 rather than 200 gives 720.
+gusuryak_08	P0558	slip	不足二升六合	2 seung 6 hap short	The shortfall is 3 seung 6 hap. The final answer agrees with that shortfall, not the printed one.
+gusuryak_08	P0558	slip	一斗一升四合	1 du 1 seung 4 hap	Doubling 6 seung 2 hap gives 1 du 2 seung 4 hap, as the next remainder implies.
+gusuryak_08	P0563	slip	之三之二	2/3	The worked trials and the answer use 3 times, not 2/3: 90 is 3 times 30, and 78 is 3 times 26.
+gusuryak_08	P0563	slip	甲一十加六十得八十	A’s 10 plus 60 gives 80	The assumed value of A is 20, not 10.
+gusuryak_09	P0568	term	隔母	mothers for the gaps	Multipliers supplied when grades are missing, as when a negative number is entered in an empty place.
+gusuryak_09	P0569	term	分母	Separate mothers	The coefficients set out for each condition, not the denominators of fractions.
+gusuryak_09	P0569	term	較算	Calculated difference	The coefficient left after elimination, used as the divisor.
+gusuryak_09	P0578	slip	三色俱減盡	All 3 colors cancel	Only vermilion cancels here. Yellow and green are still present in the next step.
+gusuryak_09	P0581	doubt	前圖右行豕負十三	the 13 pigs marked negative in the right column of the diagram before this	The table at P0580 labels this column left. The counting board referred to here is not supplied.
+gusuryak_09	P0582	term	乗母	mothers for multiplication	The numbers used to multiply the opposite columns.
+gusuryak_09	P0582	doubt	減併之數皆置不用	The numbers from subtraction and addition are all set aside unused	The later steps use the intermediate money amounts, so this may refer only to the coefficients that cancel.
+gusuryak_09	P0582	slip	以一除	Divide by 1	The divisor is 2, since B contains 2 pears.
+gusuryak_09	P0585	slip	牛二	2 oxen	The question and the method both have 3 oxen in B.
+gusuryak_09	P0588	slip	乙 | 兔六 | 雞七	B | 6 rabbits | 7 chickens	B should have 9 chickens: the 4 chickens plus the missing half chicken are doubled.
+gusuryak_09	P0589	term	通分內子	Convert the whole part to the same denominator and add in the numerator	This expresses the mixed number as a single numerator over the original denominator.
+gusuryak_09	P0589	term	寄位	set it aside in a holding place	A temporary place on the counting board for a number that will be used again.
+gusuryak_09	P0592	slip	青五通分數	The converted number for 5 cheok of blue	8,700 is for 1 cheok, not 5. The preceding 43,500 is for 5 cheok.
+gusuryak_09	P0592	slip	紅五通分數	The converted number for 5 cheok of red	44,400 is for 4 cheok, not 5.
+gusuryak_09	P0592	slip	紅綿	red silk floss	The question asks for 紅錦, red brocade.
+gusuryak_09	P0595	term	偏正	the one-sided cases and the regular ones	The one-sided cases pair outcomes of the same sort; the regular cases pair opposites.
+gusuryak_09	P0595	term	貞之復元	Constancy returning to Inception	The last of the four phases named in the Changes returns to the first.
+gusuryak_09	P0595	term	艮	Gen	The Mountain trigram, at which the Changes locates the ending and beginning of things.
+gusuryak_09	P0595	term	竒數	the amounts over or short	“Odd” amounts in the sense of discrepancies, not odd numbers as opposed to even ones.
+gusuryak_09	P0597	slip	粟木	Millet and Wood	木, wood, is printed for 米, rice. The chapter is called Millet and Rice at P0600.
+gusuryak_09	P0597	slip	錯糅正員	positives and headcounts mixed together	員, meaning a member or a count of members, stands where the standard list has 負, negative.
+gusuryak_09	P0605	slip	勾股凖乗	Multiplying to a standard with base and altitude	The method is dividing to a standard with base and altitude, not multiplying.
+gusuryak_09	P0609	term	甲子	the sexagenary cycle	The 60-term calendar cycle formed by pairing stems and branches, named after its first pair.
+gusuryak_09	P0609	term	律呂	the pitch pipes	The yin and yang sets of standard pitches, sounded with pipes.
+gusuryak_09	P0609	term	朞三百	the year of 300-odd days	An abbreviated allusion to Yao’s charge in the Documents, where the number is 366.
+gusuryak_09	P0609	term	賓興	honored the able as guests and put them forward for office	The practice of receiving worthy candidates as guests and recommending them for appointment.
+gusuryak_09	P0609	term	術士	practitioners of the technical arts	Specialists in such fields as calendrics and divination, distinguished here from Confucian scholars.
+gusuryak_10	P0615	doubt	下進○一	the carry from below, ○1	The circle interrupts the phrase; its intended position is unclear.
+gusuryak_10	P0618	term	零位	units place	Here 零 names the ones place, not a zero digit.
+gusuryak_10	P0622	slip	進二於前位	carry 2 to the next higher place	The 30 seung give a carry of 3 du, as used in the next step.
+gusuryak_10	P0622	slip	又併下進一	add the 1 carried up from below	The preceding step carries 2 seok, not 1.
+gusuryak_10	P0625	slip	減二餘七	Take away 2, leaving 7	To leave 7 out of the borrowed 10 du, subtract 3, not 2.
+gusuryak_10	P0631	term	通二格	Read off 72 from 2 diagonal places	The lattice product is read by diagonals. Here 72 occupies two places; 144 occupies three.
+gusuryak_10	P0633	term	君位	governing place	The principal unit, such as du here, even if the divisor itself starts in a smaller unit.
+gusuryak_10	P0633	doubt	題上只有升合	the problem as written has only seung and hap	The divisor also includes jak and cho. Choi may be referring to the labels in the layout.
+gusuryak_10	P0633	term	根	root	A place-value reference on the lattice, not a square root.
+gusuryak_10	P0633	slip	十七斗一升八合	17 du 1 seung 8 hap	The subtraction leaves 17 du 2 seung 8 hap.
+gusuryak_10	P0633	slip	又商一，視苐四格眼	Use 1 again and look at the fourth row of cells	The amount subtracted and the quotient of 20 du both require a digit of 2 here.
+gusuryak_10	P0633	term	空商	a zero in the quotient	Literally a blank quotient place, represented by an empty row of the lattice.
+gusuryak_10	P0633	term	微、纖	mi and seom	Here a mi is 1/10 gyu, and a seom is 1/10 mi.
+gusuryak_10	P0638	term	姤	Gou	The doubled figure commonly called Coming to Meet.
+gusuryak_10	P0638	term	復	Fu	The doubled figure commonly called Return.
+gusuryak_10	P0641	term	對	complements	Each paired digit brings the given digit up to 10.
+gusuryak_10	P0643	slip	以三一相乗者	To multiply 3 and 1	The layout and result both show 3 multiplied by 3.
+gusuryak_10	P0653	slip	列七於右上	Put 7 at the upper right	The 7 belongs at the upper left, opposite the 3 already at the upper right.
+gusuryak_10	P0657	term	時	double hours	The day is divided into 12 of these periods, each equal to two modern hours.
+gusuryak_10	P0658	doubt	百位格上一數引上	slide up 1 bead above the bar	On a conventional abacus the upper bead moves down to count. The text consistently describes the upper bead moving up to count and down to clear.
+gusuryak_10	P0670	slip	筭于存實	reckoned against the remaining dividend	The parallel instruction for the first digit has 等, “equals,” where this one has 筭.
+gusuryak_10	P0672	slip	偶然	chance	The expected third item is the corner term, as in the cube-root paragraph.
+gusuryak_10	P0674	term	崇禎戊辰	the wuchen year of the Chongzhen reign	This year of the 60-year cycle fell in 1628.
+gusuryak_11	P0683	term	四維	the 4 corners	The 4 diagonal positions, as distinct from the cardinal positions.
+gusuryak_11	P0694	doubt	每□行三子	each line of 3 numbers	One character before 行 is unreadable; 從衡皆然 specifies that the statement holds in both directions.
+gusuryak_11	P0694	term	九九合數	numbers formed from the table of nines	Read as the entries of the multiplication table, in contrast to the consecutive numbers here.
+gusuryak_11	P0695	slip	毋數	mother numbers	毋 is written for 母, as the contrast with 子數 shows.
+gusuryak_11	P0696	term	錯綜	interwoven	The Changes uses the language of weaving for the crossing and interlacing of numbers.
+gusuryak_11	P0699	term	無極	the Limitless	What has no limit or polarity, paired with the Great Ultimate in the cosmology of the Changes.
+gusuryak_11	P0701	term	純數；交數	pure numbers; crossed numbers	Names for the paired layouts from which half of each is taken in P0704.
+gusuryak_11	P0704	term	真數	the true numbers	The numbers recovered by interweaving the two halves, as distinct from the entries in either layout alone.
+gusuryak_11	P0706	term	自乗之數	a square number of entries	It is the number of entries, not their individual values, that is a square.
+gusuryak_11	P0715	term	五行	the five phases	Water, fire, wood, metal, and earth, as assigned to the number pairs in P0712.
+gusuryak_11	P0720	slip	二十子作二十六子用	20 numbers serve as 26	The 9 palaces of 4 described in P0721 use 36 places, not 26.
+gusuryak_11	P0721	term	鄰壁相兼	sharing numbers across adjoining walls	An entry can serve in neighboring palaces without adding a new number.
+gusuryak_11	P0724	term	龜文	the Turtle’s Markings	The name recalls the turtle shell traditionally associated with the Luo Writing.
+gusuryak_11	P0725	term	四正	the 4 cardinal positions	The positions above, below, left, and right of the center, as distinct from the 4 corners.
+gusuryak_11	P0728	term	井田	Well-Field	The name refers to the field layout patterned on the character 井, “well.”
+gusuryak_11	P0732	term	河五洛九	the River Chart’s 5 palaces or the Luo Writing’s 9	The River Chart has 5 positions for its pairs, and the Luo Writing has 9 cells.
+gusuryak_11	P0742	term	本積；演積	original total; expanded total	The first counts the original entries once; the second counts their uses in the expanded layout.
+gusuryak_11	P0742	slip	演積一千一百四十八	the expanded total is 1,148	The 8 groups at 147 each give 1,176, not 1,148.
+gusuryak_11	P0747	term	通変	carrying those changes through	The Changes pairs shaping by change with putting the transformations into effect.
+gusuryak_11	P0748	term	變宮	in Rearranged Palaces	The numbers are redistributed from the layout of their original palaces.
+gusuryak_11	P0752	slip	徑緯	warp and weft	徑 is written where the usual weaving term 經緯 has 經.
+gusuryak_11	P0757	term	乾之策	the stalk count for Qian	The Great Commentary on the Changes gives 216 stalks for Qian, 36 for each of its 6 yang lines.

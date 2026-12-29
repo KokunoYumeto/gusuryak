@@ -1,0 +1,388 @@
+Translate these passages from an old Chinese book of mathematics into English. In every passage somebody is talking, to people who know what the talk is about. Read it until you see what is going on, and then say it in English in one go, the way they would say it today.
+
+Be aware that a lot of translations of these old works have a strange history behind them. You are trying to get across to the modern reader, in modern terms, what the author actually meant to say, while honoring the symbolism, the terminology, the culture and everything else that was particular to the author and the life they had. None of that is erased. Choose words that mean to the modern reader, or at least clearly show the modern reader, what the author was actually saying, with the connotations the author intended, even where a traditional translation has it differently.
+
+THE BOOK
+This is the Gusuryak, Outline of the Nine Numbers (九數略), which Choi Seok-jeong (崔錫鼎, 1646–1715) wrote in Korea about 1700. He was a scholar of the Changes and one of the leading statesmen of Joseon, several times its chief minister, and he put into one book how people around him reckon and what numbers are. Everything is ordered by the Changes as Shao Yong had thought them on: adding and taking away are the two modes; adding, taking away, multiplying, and dividing are the four images, sun, moon, stars, and the starless sky; and every later method comes from these by one more division, down to the rule of three, whose four numbers he calls sun, moon, stars, and starless sky as well. Three are given and the fourth is hidden. Part A has the numbers and their places, the rods, the tables, the working of every method, and fractions; Part B twelve of the sixteen methods of the four images with their problems, many from Yang Hui, Zhu Shijie, Cheng Dawei, and the Jesuits’ books: the rule of three, squares and roots, sharing, right triangles, and measuring with square and gauge; Part C the last four, series, piles, excess and shortfall, and equations, and what the Nine Chapters were and who has been good at reckoning, in China and in Korea; Part D written reckoning, the abacus, Napier’s strips, and charts of numbers, magic squares and circles, many of them his own. He explains patiently, for people who sit with a bundle of rods before them, and he likes it when two things turn out to be the same.
+
+THE GLOSSARY
+What the words say, in Chinese: from the books these authors quote, from the commentators and the old dictionaries. The English is yours. The meaning goes into your sentence as far as English carries it; what is only explanation goes into the notes.
+數
+  數者，一、十、百、千、萬也，所以算數事物，順性命之理也。（《漢書·律曆志》）
+
+太極；兩儀；四象
+  易有太極，是生兩儀，兩儀生四象，四象生八卦（《周易·繫辭上》）
+
+太極；太一
+  太極，道之極也。…太一，數之始也。（邵雍《觀物外篇》）
+
+太極
+  合而言之，萬物統體一太極也；分而言之，一物各具一太極也。（朱熹《太極圖說解》）
+
+天地之數
+  天一地二，天三地四，天五地六，天七地八，天九地十。（《周易·繫辭上》）
+
+河圖；洛書
+  河出圖，洛出書，聖人則之。（《周易·繫辭上》）
+
+體；用
+  河圖以五生數統五成數，而同處其方，蓋揭其全以示人，而道其常，數之體也。洛書以五奇數統四偶數，而各居其所，蓋主於陽以統陰，而肇其變，數之用也。（朱熹《易學啟蒙》）
+
+大衍之數
+  大衍之數五十，其用四十有九。（《周易·繫辭上》）
+
+參天兩地
+  參天兩地而倚數（《周易·說卦》）
+
+蓍策；過揲；掛扐
+  分而為二以象兩，掛一以象三，揲之以四以象四時，歸奇於扐以象閏（《周易·繫辭上》）
+
+道；器
+  形而上者謂之道，形而下者謂之器。（《周易·繫辭上》）
+
+神而明之
+  神而明之，存乎其人（《周易·繫辭上》）
+
+探賾索隱
+  探賾索隱，鉤深致遠（《周易·繫辭上》）
+
+象；數
+  物生而後有象，象而後有滋，滋而後有數。（《左傳·僖公十五年》）
+
+太陽；太陰；少陽；少陰
+  太陽為日，太陰為月，少陽為星，少陰為辰，日月星辰交而天之體盡之矣（邵雍《觀物內篇》）
+
+日；月；星；辰
+  天之體數四而用者三，不用者一也（邵雍《觀物外篇》）
+
+辰
+  辰，天壤也。（朱熹《朱子語類》2）
+  空無星處謂之辰（朱熹《朱子語類》23）
+
+消；息
+  天地盈虛，與時消息（《周易·豐·彖》）
+
+損；益
+  損上益下，民說無疆（《周易·益·彖》）
+  損下益上，其道上行（《周易·損·彖》）
+
+裒多益寡
+  君子以裒多益寡，稱物平施。（《周易·謙·象》）
+
+律娶妻而呂生子
+  律取妻，而呂生子（《漢書·律曆志》）
+
+準；䂓；矩；繩；衡
+  權與物鈞而生衡，衡運生規，規圜生矩，矩方生繩，繩直生準，準正則平衡而鈞權矣。（《漢書·律曆志》）
+
+先其筭命
+  先其算命。（《漢書·律曆志》）
+
+語大；語小
+  君子語大，天下莫能載焉；語小，天下莫能破焉。（《中庸》）
+
+正名
+  必也正名乎（《論語·子路》）
+
+法
+  斷木為棋，梡革為鞠，亦皆有法焉。（揚雄《法言·吾子》）
+
+差若毫釐
+  君子慎始，差若毫釐，繆以千里（《禮記·經解》）
+
+數；義
+  禮之所尊，尊其義也。失其義，陳其數，祝史之事也。故其數可陳也，其義難知也。（《禮記·郊特牲》）
+
+宇宙在乎手
+  宇宙在乎手，萬化生乎身。（《陰符經》）
+
+宇；宙
+  往古來今謂之宙，四方上下謂之宇（《淮南子·齊俗》）
+
+物之不齊
+  夫物之不齊，物之情也（《孟子·滕文公上》）
+
+範驅；詭遇
+  吾為之範我馳驅，終日不獲一；為之詭遇，一朝而獲十。（《孟子·滕文公下》）
+
+千蹊萬徑
+  千蹊萬徑，皆可以適國（《大學或問》）
+
+摩；流
+  木與木相摩則然，金與火相守則流。（《莊子·外物》）
+
+生數；成數
+  天一生水，地六成之（朱熹《易學啟蒙》）
+
+六藝
+  三曰六藝：禮、樂、射、御、書、數。（《周禮·大司徒》）
+
+賓興
+  以鄉三物教萬民而賓興之（《周禮·大司徒》）
+
+藝
+  吾不試，故藝。（《論語·子罕》）
+
+身通六藝者七十有二人
+  孔子以詩書禮樂教，弟子蓋三千焉，身通六藝者七十有二人。（《史記·孔子世家》）
+
+朞三百
+  朞三百有六旬有六日，以閏月定四時，成歲。（《尚書·堯典》）
+
+大撓；容成；隷首；伶倫
+  大橈作甲子，黔如作虜首，容成作曆（《呂氏春秋·勿躬》）
+
+玄
+  玄有二道，一以三起，一以三生（揚雄《太玄·玄圖》）
+
+乾道變化
+  乾道變化，各正性命（《周易·乾·彖》）
+
+坤德之安貞
+  安貞之吉，應地無疆。（《周易·坤·彖》）
+
+虧盈益謙
+  天道虧盈而益謙（《周易·謙·彖》）
+
+貞復則元
+  元者，生物之始（朱熹《周易本義》）
+
+格物；致知
+  致知在格物。（《大學》）
+
+游藝
+  志於道，據於德，依於仁，游於藝。（《論語·述而》）
+
+TECHNICAL WORDS
+What the author himself says about them, and the English that our edition uses for them.
+
+-- The book
+九數 -> the nine numbers   (The old name for mathematics with its nine branches, one of the six arts. Choi also thinks of the digits from 1 to 9.)
+略 -> outline   (九數略, Gusuryak: Outline of the Nine Numbers.)
+九章 -> the nine chapters   (The nine branches and the old book named after them.)
+如云；今有；原有 -> for example; suppose there is; suppose there was   (They open a problem.)
+問；荅曰；術曰 -> Question; Answer; Method
+依圖布筭；布筭如式 -> lay out the rods as in the diagram; lay out the rods like this   (圖 (also cut 啚) is a counting board as well as a drawing or a chart.)
+合問 -> this agrees with the question
+按 -> Note   (Opens a remark of his own.)
+口訣 -> rhyme   (Lines to be learned by heart.)
+新定 -> newly made   (By Choi himself.)
+-- Heaven, earth, and number
+道；器 -> the Way; tool   (In the Changes: what is above form and what has form. The rods, the compass, and the scales are 器.)
+太極；太一 -> the Great Ultimate; the Great One
+兩儀 -> the two modes   (Yin and yang.)
+四象 -> the four images   (What the two modes give when each is divided again. Choi orders all methods of reckoning by them.)
+太陽；太陰；少陽；少陰 -> greater yang; greater yin; lesser yang; lesser yin   (The four images. In this book adding, taking away, multiplying, and dividing, and so on through four rounds.)
+日；月；星；辰 -> sun; moon; stars; the starless sky   (The four bodies of heaven in Shao Yong. Choi names the four numbers of a proportion after them: 日一率 sun, the first rate, 月二率 moon, the second rate, 星三率 stars, the third rate, 辰四率 the starless sky, the fourth rate. Three are given, and the fourth is hidden, like the part of the sky where no star is seen.)
+陰；陽 -> yin; yang
+乾；坤；六子 -> Qian (heaven); Kun (earth); the six children   (The first two figures of the Changes and the six that come from them.)
+體；用 -> body; use   (What a thing is, and what it does.)
+  日月為體數，星辰為用數；陰陽之純者為體，其錯者為用也。體為賓，用為主。（崔錫鼎）
+理；象 -> principle; image
+消；息 -> wane; grow   (As the moon does. 减 is waning and 加 growing.)
+損；益 -> loss; gain   (Also the names of two neighboring figures of the Changes.)
+正；變 -> regular; changed   (The regular methods and those that are made from them by a change. 正之正, 正之變, 變之正, 變之變: the regular of the regular, the changed of the regular, the regular of the changed, the changed of the changed.)
+天數；地數 -> heaven’s numbers; earth’s numbers   (The odd and the even ones from 1 to 10.)
+生數；成數 -> generating numbers; completing numbers   (1 to 5 and 6 to 10. In the chapter on places: a number while it comes into being, and a number that is complete.)
+河圖；河啚；洛書 -> the River Chart; the Luo Writing   (Two old figures of dots, 1 to 10 and 1 to 9; the second is the magic square of three.)
+大衍之數 -> the number of the great expansion   (50, the number of the yarrow stalks.)
+兀會；元會 -> cycle and epoch   (In Shao Yong a cycle, 元, has 129,600 years and twelve epochs, 會.)
+化裁 -> shape by change   (A word of the Changes.)
+-- Numbers and places
+小數；正數；大數 -> small numbers; middle numbers; great numbers   (Parts of the unit; 1 to 10,000; 100,000,000 and above. Elsewhere 正數 is a regular method or a positive number.)
+億；兆；京 -> eok; jo; gyeong   (In the middle count of this book 10^8, 10^16, 10^24. 垓 hae, 秭 ja, 穰 yang, 溝 gu, 澗 gan, 正 jeong, 載 jae go on in the same way.)
+上數；中數；下數 -> the upper, the middle, the lower count   (Three ways to use the names from 億 on.)
+位；首位；尾位；末位 -> place; first place; last place   (In a row of numbers also: term.)
+進；退 -> move up; move back   (By one place on the board.)
+定位 -> fixing the places
+〇；零 -> 0, or the circle that divides two parts of the text; and   (In 三零二之一, 3 1/2, 零 joins the whole number to the fraction.)
+元數；法數 -> original number; working number   (What is multiplied, and what it is multiplied or divided by. In a calculation also multiplier and divisor.)
+  乗法，為主者，元數也；所乗者，法數也；所得者，積數也。除法，為主者，法數也；所除者，實數也；所求者，商數也。（崔錫鼎）
+實；實數；積數；商數 -> dividend; the number worked on; product; quotient
+顯數；隱數 -> open number; hidden number   (The one that is given and the one that is asked for.)
+夫；妻；母；子 -> husband; wife; mother; child   (In a product the original number is the husband and the multiplier the wife; in a division the divisor is the mother and the dividend the child. In a fraction 母 is the denominator and 子 the numerator.)
+綱數；目數 -> heading number; item number   (The two factors in the table of nines.)
+  右為目數，左為綱數，夫綱而妻目也。（崔錫鼎）
+母數；子數 -> mother number; child number   (In the table of nines the two factors and their product; in the squares of 100 the tens and the units.)
+-- Reckoning with rods
+筭 -> rod; reckoning, calculation
+布筭 -> lay out the rods
+從；衡；縱；橫 -> upright; lying   (Units, hundreds, and ten thousands are laid with upright rods, tens and thousands with lying ones. In a square: down and across.)
+格 -> row; cell   (一格筭, 二格筭, 三格筭, 四格筭: reckoning in one, two, three, four rows.)
+呼；對呼 -> call; call against each other   (Say the line of the multiplication table for two digits.)
+九九 -> the table of nines   (Also nine times nine.)
+因；囙 -> multiply by one digit
+加法 -> adding   (Among the six changed methods: adding outside the body, for a multiplier that begins with 1.)
+乗；乗法 -> multiply; multiplication   (Among the six changed methods: multiplying with the head held back.)
+歸；歸法；九歸 -> return; the returning method; the nine returns   (Dividing by one digit with the division rhymes.)
+减；减法 -> take away; subtraction   (Among the six changed methods: taking away outside the body, for a divisor that begins with 1.)
+除；除法；歸除 -> divide, take away; division; return and take away   (Among the six changed methods: dividing by several digits with the rhymes.)
+步乗；影筭 -> multiplying step by step; shadow reckoning   (The full multiplication with three rows: the working number walks along under the original number.)
+  步乗者，陽之正，揚輝謂之相乗，俗稱影筭。（崔錫鼎）
+商除 -> division by trial   (Every digit of the quotient is estimated.)
+身；本身；身外；挨身；隔位 -> the body; itself; outside the body; right beside the body; a place farther on   (The number that is being multiplied or divided, as it stands on the board.)
+留頭 -> with the head held back   (The first digit of the multiplier comes last.)
+成功者去 -> what has done its work goes   (A digit that has been used is taken off the board.)
+還原 -> going back to the source   (Undoing a calculation by its reverse.)
+命之；命分 -> name it; name the parts   (Give a remainder as a fraction.)
+  命之，謂以法為母，以實為子，命為幾何分之幾何也。（崔錫鼎）
+而一 -> one for each   (One for every time that the dividend holds the divisor; so the old books say divide.)
+損乗；益除 -> multiplying by loss; dividing by gain   (Taking away what the multiplier lacks of 10, and adding what the divisor lacks of 10.)
+求一 -> making it one   (Both numbers are doubled or halved until the working number begins with 1.)
+  求一者，乗除之變也。（崔錫鼎）
+雙一 -> twos and ones   (Multiplying and dividing with doubles and singles only.)
+  雙一者，加减之變也。（崔錫鼎）
+金蟬脫殼 -> the golden cicada slips its shell   (Another name for it.)
+-- The sixteen methods of the four images
+絫加；絫减；累加；累減 -> adding over and over; taking away over and over
+相乗；相除 -> multiplying; dividing   (One number by one other.)
+緫乗；緫除；總乗；總除 -> multiplying all together; dividing by all together
+準乗；準除 -> multiplying to a standard; dividing to a standard   (The rule of three, direct and inverse.)
+  此法以用數準體數，求乗得之數，故名曰準乗，本名異乗同除。（崔錫鼎）
+方乗；方除 -> multiplying by the side; dividing by the side   (Squares and areas; roots.)
+子母準乗；勾股準除 -> multiplying to a standard with mother and children; dividing to a standard with base and altitude   (Sharing in proportion; right triangles.)
+  凡物數之大小不齊者，必權其子母而列衰以相準，故名曰子母準乗。（崔錫鼎）
+逓乗；遞除；逓除 -> multiplying by steps; dividing by steps   (Series and piles; their number of terms.)
+盈虛較乗；正負較除；較乗；較除 -> multiplying with a difference, by excess and shortfall; dividing with a difference, by positive and negative   (The rule of false position; linear equations.)
+  凡物數之隱奧難明者，必列母而互不察其盈虛，而或併或減，以較數求其乗數之實，故名曰較乗。凡物數之錯糅不分者，必列母以互乗，明其正負，而一加一減，以較數求其除數之端，故名曰較除。（崔錫鼎）
+-- Proportion
+率 -> rate
+孟率；仲率；叔率；季率 -> the eldest, the second, the third, the youngest rate   (The four rates called like brothers.)
+準；準表 -> standard; the gauge   (The second rate, by which the fourth is measured as a height is by a gauge pole.)
+  辰為月之景，隱數為法數之景，故以法數為準表。（崔錫鼎）
+表；景 -> gauge pole; shadow
+交準；反準 -> crossed standard; reversed standard
+  準乗之法，星不及日則辰不及月，星過于日則辰過于月，夫是之謂交準；準除之法，星不及日則辰過于月，星過于日則辰不及月，夫是之謂反準。（崔錫鼎）
+合準；重準 -> joined standard; repeated standard   (Two conditions multiplied into one rate; one proportion after another.)
+  其有諸數參會，難以一例推究者，或用合準，或用重準。（崔錫鼎）
+紐數 -> knot   (A common divisor.)
+異乗同除；同乗異除 -> multiply by the unlike, divide by the like; multiply by the like, divide by the unlike   (The older names.)
+改式；本式 -> changed layout; proper layout
+原物；原價；今物；今價 -> goods then; price then; goods now; price now
+大法；小法；大實；小實 -> the larger divisor, the smaller divisor; the larger dividend, the smaller dividend
+衰；衰分 -> grade; sharing by grades
+共母；緫衰；共子；緫實；各衰；各實 -> the mothers together; the sum of the grades; the children together; the whole dividend; each grade; each dividend
+較；較衰；借衰 -> difference; grades by differences; borrowed grades
+  借衰者，數有隐賾，非衰分所可得，則別借虛數以類徵之，即子母之變數也。（崔錫鼎）
+通數 -> a number that suits all   (One that can be divided by all denominators.)
+甲；乙；丙；丁；戊 -> A, B, C, D, E   (Persons in a problem; 己 F, 庚 G, 辛 H. The names of points in the drawings stay as characters.)
+-- Fractions
+之分 -> fractions
+三之二；七之四 -> 2/3; 4/7   (The denominator comes first: of three, two.)
+整 -> whole number
+命分；約分；課分；合分；析分；通分；加分；减分；乗分；除分 -> naming, reducing, comparing, joining, splitting, converting, adding, subtracting, multiplying, dividing fractions
+互乗；互减 -> cross-multiply; take away in turn
+倒位 -> turned upside down
+-- Fields and roots
+方田；直田；圓田；勾股田；圭 -> square field; rectangular field; round field; base-and-altitude field; jade tablet   (The last is a triangle with two equal sides.)
+方面；積；羃 -> side of the square; area, volume; square, power
+方四圓三 -> square four, round three   (The circle takes 3/4 of the square around it.)
+借一筭；借筭 -> borrow one rod; the borrowed rod   (1, set down as the first rate.)
+  方乗，借一筭為首率，以首率乗三率得二率，是為演筭；復以三率乗之，得四率。（崔錫鼎）
+演筭；演虛 -> the number that is unrolled; unroll an assumed number   (An auxiliary number.)
+初商；續商 -> the first digit of the quotient; the next digit   (Also of a root.)
+方法；㢘；㢘法；隅；隅法 -> square divisor; edge; edge divisor; corner; corner divisor   (㢘 is 廉.)
+從方；從廉；帶從；減從 -> appended square; appended edge; with an appended term; with a term taken away
+平方；立方 -> square; cube
+平㢘；長㢘；上㢘；下㢘 -> flat edge; long edge; upper edge; lower edge
+天元一 -> the celestial element   (The unknown in Zhu Shijie.)
+長；平；和 -> length; breadth; sum
+-- Series, piles, and doubling
+遍加；逓加；循次 -> adding step by step; in order   (An arithmetic series.)
+超加；超位 -> adding by leaps   (A step greater than 1. 超母, the mother of the leaps, is the step.)
+  凡超位加，必審其母，如超二、超三，各以所超為母。（崔錫鼎）
+堆垜；尖堆；平堆 -> piles; pointed pile; flat-topped pile   (A series from 1 and a series from a greater number, drawn as a triangle and as a trapezoid.)
+圭；梯 -> jade tablet; ladder   (Triangle and trapezoid.)
+圓箭；方箭；三稜箭 -> round, square, three-edged arrows   (Bundles about one in the middle, 6, 8, or 9 more in every ring.)
+三角垜；四角垜 -> three-cornered pile; four-cornered pile   (Fruit in layers.)
+底子；底脚 -> the bottom row
+倍加；倍母 -> adding by multiples; the mother of the multiple   (A geometric series; its factor less 1.)
+-- Excess and shortfall; measures side by side
+盈；虛；朒；不足；適足 -> excess; empty; lag; shortfall; exactly enough
+盈朒 -> excess and lag   (The name of the chapter.)
+借盈；虛數 -> borrowed excess; an assumed number   (Problems with one unknown, solved by trying two numbers.)
+  借盈者，數有雜互，非盈朒所可推，則疊借他數以互徵之，即盈虛之變數也。（崔錫鼎）
+左母；右母 -> left mother; right mother   (The number that belongs to each side.)
+方程 -> measures side by side   (Linear equations, set out in columns of rods.)
+正；負 -> positive; negative   (Red and black rods; in the print a stroke goes through a negative number.)
+同名；異名 -> the same name; different names
+無人 -> has nobody across from it
+遍乗；徧乗 -> multiply all through
+-- Measuring with square and gauge
+矩度 -> the measuring square   (A square board with a sight, a plumb line, and two scales of 12 parts, the quadratum geometricum of the Jesuits.)
+矩極 -> the corner of the square   (From it the plumb line hangs.)
+直影；倒影；直度；倒度 -> the upright shadow; the turned shadow; the upright scale; the turned scale   (The two scales, umbra recta and umbra versa.)
+  直影者，繩在乙丙界內，即勾影也，如立表地中，影落地面者是。（崔錫鼎）
+權線；權 -> plumb line; weight
+竅；通光；耳 -> hole; light hole; ear   (The sights.)
+重矩；重表 -> the double square; the double gauge   (Measuring from two places.)
+前却 -> step forward or back
+平鏡 -> level mirror
+相參直 -> in one line
+-- Other ways to reckon
+文筭；寫筭 -> written reckoning; reckoning by writing
+鋪地錦 -> brocade spread on the ground   (The lattice for multiplying.)
+格眼；罫 -> cell; box of the grid
+勾 -> strike out   (In written subtraction. Elsewhere the base of a triangle.)
+珠筭 -> reckoning with beads   (The abacus.)
+籌筭；籌 -> reckoning with strips; strip   (Napier’s bones, which Giacomo Rho had described in Chinese in 1628.)
+匣 -> case
+-- Charts
+陽啚；陰啚 -> yang chart; yin chart   (Two squares with the same numbers.)
+宮 -> palace   (One group of a chart; so the nine cells of the Luo Writing are called.)
+子 -> number   (In the charts: one of the numbers that are placed. 二十一子作二十五子用: 21 numbers serve as 25, since some belong to two groups.)
+用五；用六；用七；用八；用九 -> in fives; in sixes; in sevens; in eights; in nines   (How many numbers make a group.)
+衍數；易數；範數 -> the number of the expansion (49); the number of the Changes (64); the number of the Great Plan (9)
+重儀；重象；重卦 -> the doubled modes (16); the doubled images; the doubled figures (64)
+章策；氣策；候策 -> the stalks of the cycle (19 years); of the solar terms (24); of the five-day periods (72)
+脊 -> ridge   (The diagonal.)
+隊 -> squad
+武侯陣啚 -> the Martial Marquis’s chart of the battle array   (Zhuge Liang (181–234) and his eightfold array.)
+-- Chapters of the Nine Chapters
+方田；粟米；粟布；衰分 -> Rectangular Fields; Millet and Rice; Millet and Cloth; Sharing by Grades
+少廣；商功；均輸 -> Small Width; Assessing Labor; Fair Transport
+盈朒；方程；勾股；句股 -> Excess and Lag; Measures Side by Side; Base and Altitude
+-- Measures
+忽；絲；毫；釐；分；寸；尺；丈；引 -> hol, sa, ho, li, pun, chon, cheok, jang, in   (Lengths, each ten times the one before; the small ones are also parts of a nyang and tenths in general. 釐 (also 厘) and 里 sound alike in Korean; here the hundredth is written li and the mile ri.)
+步；尋；常；端；匹；里 -> bo, sim, sang, dan, pil, ri   (5 cheok make a bo, 300 or 360 bo a ri.)
+畒 -> myo   (240 square bo.)
+結；負；束；把 -> gyeol, bu, sok, pa   (Korean measures of land by its harvest.)
+圭；撮；抄；勺；合；升；斗；石；斛；龠 -> gyu, chwal, cho, jak, hap, seung, du, seok, gok, yak   (Volumes. In Korea 15 du made a seok.)
+黍；絫；銖；錙；分；两；兩；斤；鈞 -> seo, ru, su, chi, pun, nyang, geun, gyun   (Weights: 24 su make a nyang, 16 nyang a geun, 30 geun a gyun.)
+錢；文；貫；錠 -> jeon, mun, gwan, jeong   (錢 is a tenth of a nyang; as money, 錢, it is just money. A gwan has 1,000 mun, a coin each.)
+
+Titles: 易, 周易: the Changes; 易大傳: the Great Commentary on the Changes; 毛詩: Mao’s Songs; 尙書: Documents; 洪範: the Great Plan; 陰符經: Classic of the Hidden Accord; 法言: Model Sayings; 綱目: Outline and Details; 邵子全書: Complete Works of Master Shao; 朱子大全: Great Collection of Master Zhu; 易學啓蒙: Introduction to the Study of the Changes; 大學或問: Questions on the Great Learning; 經世: Shao Yong’s Ordering the World; 九章, 九章筭經: Nine Chapters; 七改筭: Reckoning Seven Times Revised; 啓蒙, 筭學啓蒙: Introduction, Introduction to Mathematical Studies; 統宗, 筭法統宗, 筭學統宗: Comprehensive Methods, Comprehensive Methods of Calculation; 筭寶: Treasury of Calculation, by Yang Hui; 乗除筭: Multiplying and Dividing; 摘竒筭法: Choice Strange Methods of Calculation; 田畝比類: Fields and Their Kinds; 詳明筭法: Detailed and Clear Methods of Calculation; 天學初函, 天學: First Collection of the Learning of Heaven, Learning of Heaven; 籌筭: Reckoning with Strips; 嘿思集: Collection of Silent Thoughts; 大典: the Great Code of Joseon
+
+Two examples. The Duke of Lu has just beaten a much bigger state, and asks the man who told him when to strike how it was done:
+
+既克，公問其故。對曰：「夫戰，勇氣也。一鼓作氣，再而衰，三而竭。彼竭我盈，故克之。夫大國，難測也，懼有伏焉。吾視其轍亂，望其旗靡，故逐之。」
+
+When they had won, the duke asked him for the reason. "Fighting is a matter of nerve," he said. "The first roll of the drums gets it up, at the second it is sinking, at the third it is gone. Theirs was gone and ours was at its height, and so we beat them. But a big state is hard to see through, and I was afraid that they had men lying in wait. I looked at their wheel tracks, and they ran all over the place. I looked out at their flags, and they were drooping. So we went after them."
+
+A monk is talking with the Chan master Zhaozhou:
+
+問：「如何是道？」師曰：「牆外底。」曰：「不問這個。」師曰：「你問那個？」曰：「大道。」師曰：「大道透長安。」
+
+A monk asked, "What is the way?" The master said, "It's on the other side of the wall." "That's not the one I'm asking about." "Which one are you asking about?" "The great way." The master said, "The great way goes straight through to Chang'an."
+
+HOW EXACT
+The readers rely on every sentence of yours as if it were the author's. Every sentence is translated in full: nothing left out, nothing shortened, nothing added, no explanation, no bracket of yours; what needs explaining goes into the notes. Quantifiers, conditions, negations and comparisons keep their exact force (皆 all, 各 each, 凡 in every case, 莫不 none that does not, 不可 cannot, 不滿 less than). A mistake of the original is translated as it stands and entered in the notes as slip. Where he says nothing but a rule for calculating, it is a plain rule in English too: "Method: ..." with short imperatives.
+Numbers stand in figures (23; 1,640; 2/3; 5 3/7), with a comma from 1,000 up; a small number in running prose that counts nothing stays a word. Units and the names of high numbers stand in their Korean reading, as in the list, also in the plural: bo, cheok, chon, pun, li (釐, 厘), ho, sa, hol, jang, ri (里), myo, gyeol, bu, sok, pa, gok, seok, du, seung, hap, jak, cho, chwal, gyu, geun, nyang, jeon, su, pil, dan, gwan, mun; eok, jo, gyeong. Coins (錢 where it means money, 文 where coins are counted): “coins” or “mun”. 今有 at the beginning of a problem is "Suppose there is", 問 "Question:", 荅曰 or 答曰 "Answer:", 術曰 "Method:".
+Everything in \Com{...} is small print in the old books, that is, commentary. Your English of it stands in \Com{...} at the same place. Every \Com{...} and every mark like {{S1: 71, 77, 83, 89}}, a row of numbers (write {{S1}}), every circle ○, which divides two parts of a paragraph, every ¶, and every sign ‖ and | , which divide the rows and the cells of a table, appears exactly as often as in the original, at the place where it belongs. 《》 becomes a title with capitals and no brackets, 「」 becomes “ ”. A fraction 三之二 is 2/3 (the denominator stands first) and 七零五之四 is 7 4/5. In a table in words the entries are divided as in the original; 一為主，加一得二，加二得三 is “With 1 as the host: add 1, it makes 2; add 2, it makes 3”. The rhymes of the multiplication and the division table stay rhymes, in words: one two makes two; three four twelve; two one, fill it up to five; meet two, move up and make ten. The lines of a verse are divided by “ / ” in your English; they need no rhyme. 右圖 and 右 point to what stands before, on the right in the old book: “the diagram before this”, “these”.
+
+THE INPUT
+The text comes in whole paragraphs. Each begins with its number in square brackets, such as [P02], and with the place or the kind of the paragraph in round brackets, which you do not translate. The boards of rods, the drawings, and the charts stand between the paragraphs in the book and are not in the input; (board) shows where one stands. The old print has no punctuation; the marks are ours and can be wrong.
+
+THE ANSWER
+Exactly this form, with nothing before the first marker line and nothing after the last:
+=====BEGIN=====
+[P01] the translation of paragraph P01, on one line
+[P02] the translation of paragraph P02, on one line
+... every paragraph, each under its own number, in the same order
+=====END=====
+=====NOTES=====
+P01<TAB>kind<TAB>the words of the original<TAB>what you wrote<TAB>a short reason
+=====END NOTES=====
+<TAB> is one TAB character. The kind is one of: term (a technical word that is not in the glossary and whose English was a choice, at its first occurrence), slip (a mistake in the original: a misprint, a wrong sign, letter, number or reference), doubt (a place whose meaning you could not settle). When there is nothing to note, the notes part holds only its two marker lines.
+
+Numbers written in words stand in words. Names stand in the form usual in English (Choi Seok-jeong 錫鼎, who says his own name where a Chinese writer says “I, your servant”; Confucius for 子 and 孔子; the Yellow Emperor; Da Nao 大撓, Rong Cheng 容成, Li Shou 隷首, Ling Lun 伶倫; Yao for 放勛; Yu the Great; the Duke of Zhou; Yan Yuan and Zigong; Shao Yong for 邵子 and 邵堯夫; Master Cheng 程子; Zhu Xi for 朱子 and 朱夫子; Cai Yuanding and his son for 蔡季通父子; Sima Qian, Yang Xiong, Zhang Heng, Zheng Xuan, Zu Chongzhi, Liu Hui, Kong Yingda, Wang Pu, Hu Yuan; Luoxia Hong, Guo Pu, Li Chunfeng, Yixing; Ji Ran, Cao Yuanli, He Zhi, Liu Yan; Yang Hui 揚輝; Zhu Shijie; Cheng Dawei; Li Zhizao; Yelü Chucai; Matteo Ricci 利瑪竇; Adam Schall 湯若望; Giacomo Rho 羅雅谷; Zhuge Liang, the Martial Marquis. Korean names in their Korean form: Choe Chiwon 崔致遠 of Silla, Nam Chungyeong Jae 南忠景在, Hwang Ikseong Hui 黄翼成喜, Seo Munkang Gyeongdeok 徐文康敬德, Yi Hwang 李滉, Yi I 李珥, Kim Sijin 金始振, Yi Gwan 李慣, Im Jun 任濬, Bak Yul 朴繘, Gyeong Seonjing 慶善徵; Joseon, Silla). A mistake of the original is translated as it stands and entered in the notes as slip. American spelling.

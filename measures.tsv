@@ -1,0 +1,51 @@
+group	Chinese	Korean name	size
+Length	忽	hol	the thread that a silkworm spins
+Length	絲	sa	10 hol
+Length	毫	ho	10 sa
+Length	釐	li	10 ho
+Length	分	pun	10 li
+Length	寸	chon	10 pun
+Length	尺	cheok	10 chon
+Length	丈	jang	10 cheok
+Length	引	in	10 jang
+Length	步	bo	5 or 6 cheok
+Length	尋	sim	8 cheok
+Length	常	sang	2 sim
+Length	端	dan	a length of cloth, 5 or 4 jang
+Length	匹	pil	a bolt of cloth, 32 or 24 cheok, in Korea 40 or 35
+Length	里	ri	360 or 300 bo
+Fields	畝	myo	240 square bo, in China
+Fields	把	pa	1 cheok of the Korean field foot, square
+Fields	束	sok	10 pa
+Fields	負	bu	100 pa
+Fields	結	gyeol	10,000 pa
+Money	文	mun	one coin
+Money	貫	gwan	1,000 mun
+Money	錠	jeong	5 gwan
+Money	錢	jeon	in Korea 10 mun
+Money	兩	nyang	in Korea 100 large or 400 small coins
+Grain	圭	gyu	6 grains of millet
+Grain	撮	chwal	10 gyu
+Grain	抄	cho	10 chwal
+Grain	勺	jak	10 cho
+Grain	龠	yak	1,200 grains, what the pipe of the yellow bell holds
+Grain	合	hap	10 jak, or 2 yak
+Grain	升	seung	10 hap
+Grain	斗	du	10 seung
+Grain	斛	gok	10 du, also called 石 seok
+Grain	石	seok	in Korea 15 du
+Weight	黍	seo	a grain of millet
+Weight	絫	ru	10 seo
+Weight	銖	su	10 ru
+Weight	分	pun	6 su
+Weight	錙	chi	8 su
+Weight	兩	nyang	24 su; later divided into 10 jeon 錢, 100 pun 分, and 1,000 li 釐
+Weight	斤	geun	16 nyang
+Weight	稱	ching	15 geun, in Korea 100
+Weight	鈞	gyun	30 geun
+Weight	石	seok	4 gyun
+Weight	引	in	200 geun
+Small numbers	分 釐 毫 絲 忽	pun, li, ho, sa, hol	1/10, 1/100, and so on, down to 1/100,000
+Small numbers	微 纖 沙 塵 埃 渺 漠	mi, seom, sa, jin, ae, myo, mak	go on in the same way
+Great numbers	億 兆 京	eok, jo, gyeong	\(10^{8}\), \(10^{16}\), \(10^{24}\) in the middle count, which he uses; \(10^{5}\), \(10^{6}\), \(10^{7}\) in the lower; \(10^{8}\), \(10^{16}\), \(10^{32}\) in the upper
+Great numbers	垓 秭 穰 溝 澗 正 載	hae, ja, yang, gu, gan, jeong, jae	\(10^{32}\), \(10^{40}\), and so on, up to \(10^{80}\)

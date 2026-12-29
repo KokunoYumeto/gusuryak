@@ -1,28 +1,71 @@
-# 九數略 *Gusuryak*, by Choi Seok-jeong (최석정, 崔錫鼎)
+# 九數略 · *Gusuryak*, Outline of the Nine Numbers, by Choi Seok-jeong (about 1700)
 
-**A draft: the text is typed and compared, the translation is still to come (28 December 2026).**
+[PDF, Chinese and English](gusuryak-zh-en.pdf), 205 pages
 
-Choi Seok-jeong (1646–1715), several times prime minister of Korea, wrote this book of arithmetic about 1700. He arranges the whole of calculating by the four images of the *Changes*, takes it from the first multiplications to equations and root extraction with counting rods, tells of the abacus, of multiplying on a lattice and of Napier's rods, which had come from the West, and ends with squares and figures made of numbers. In one of them, a square of nine by nine, every cell holds two numbers: in every row and every column each of the numbers 1 to 9 stands once in the first place and once in the second, and no pair comes twice. Today this is called a pair of orthogonal Latin squares; read as one number, the cells also form a magic square. He writes that this square and the three after it are newly made (新定). Euler took up such squares about eighty years later. The book is written in Chinese, as learned books were in Korea. There is a Korean translation (2006); we know of none into a Western language.
+Choi Seok-jeong (최석정, 崔錫鼎, 1646–1715) was several times chief minister of Korea. In this book he goes through the whole of mathematics as it was known around him and puts it in one order, the order of the *Changes*: every calculation is a proportion of four numbers, and the four are sun, moon, stars, and the starless sky; three are given, and the fourth is hidden. Adding is yang, taking away is yin. From there he goes on to roots, right triangles, series, and equations. He tells how to lay out counting rods, how to write a multiplication on a lattice, how the abacus and Napier's strips work, and at the end he makes squares and circles of numbers, many of them his own.
 
-| File | |
+This is the whole book, in Chinese, in which learned books were written in Korea, and in English, with all its boards, tables, drawings, and charts. We know of no older English translation.
+
+Some places to begin with, by the numbers in the margin of the PDF:
+
+| Passage | |
 |---|---|
-| `text/columns.txt` | the whole text, half-leaf by half-leaf, a line for each printed column; `(right/left)` are notes in small characters, `{825}` numbers in counting rods, `B:` rows of boards and squares, `F:` drawings |
-| `text/boards.json` | the 118 counting boards, tables, lattices and rods, cell by cell; `<` belongs to the cell on its left, `^` to the one above, `x¬` is struck out |
-| `text/boards_corrected.tsv` | 17 places in the boards where the print is wrong, with what is meant |
-| `method/reading.md` | what each of the two readers was told |
-| `method/settling.md` | what the reader was told who looked up the differences |
-| `method/notation.md` | the notation of this book, sent with both |
-| `method/boards.md` | what the readers of the boards were told |
+| 25.65 | The square of nine by nine with two digits in every cell. Read by themselves the first digits form a Latin square, and so do the second digits, and no pair comes twice: a pair of orthogonal Latin squares, more than sixty years older than Euler's. Read as one number the cells form a magic square. |
+| 25.45 | Thirty numbers in the shape of a tortoise shell. Every hexagon has the sum 93. |
+| 13.1, 14.17 | Why every calculation belongs to one of the four images. |
+| 16.42 to 16.81 | Finding heights, distances, and depths with a pole, a mirror, and the measuring square of the Jesuits. At the end he shows where, as he sees it, the Western books put their numbers in the wrong order. |
+| 17.55 | One hol of silver that doubles every day for 64 days: 18,446,744,073,709,551,615. |
+| 17.106 | Oxen, sheep, and pigs, sold and bought: linear equations with negative numbers, in six diagrams. |
+| 21.1 | A history of mathematics that ends with the Koreans of his own time. |
+| 22.20 | Multiplying on a lattice was known; the division that goes with it is his own. |
 
-Not finished: some squares run over several pages and are not joined yet; the circles and the drawings of the second volume are only described; punctuation and translation are missing.
+## Where the text comes from
 
-## How it was made
-Every page was typed twice from the scan, by Claude Opus 5.6 and by Claude Sonnet 5.6 (Anthropic), both at effort low, neither knowing the other's text. A program compared the two; every place where they differ was cut out of the scan and settled by Claude Opus 5.6 at effort medium. We had tried this on ten pages with a third, slower reading beside it: in 7,426 words of Arabic and Sanskrit there was no place where the two agreed on something that the third read otherwise. Claude Opus 5.6 at effort max wrote the programs, tested them and put the text together. The coordination is Floris Alderliefste's. The boards were typed apart, twice, from enlarged pictures, and calculated through.
+From the woodblock print in two volumes in the National Library of Korea (control number CNTS-00089712122), read from the library's scan. We publish our text and drawings and none of the library's pictures.
 
-The print: woodblock print in two volumes, copy of the National Library of Korea. We publish our text and none of its pictures.
+1. **Typed twice.** Claude Opus 5.6 and Claude Sonnet 5.6 (Anthropic, both at effort low) typed all pages, each without the other's work. What they were told: [the brief](reading/brief-for-the-readers.md), [the notation](reading/notation.md).
+2. **Compared.** Claude Opus 5.6 (effort medium) looked up in the scan every place where they differ ([the brief](reading/brief-for-the-differences.md)). The boards and charts were read apart from the text, twice, from enlarged pictures ([the brief](reading/brief-for-the-boards.md)).
+3. **Calculated.** Every problem, board, square, and circle was calculated. What does not come out was looked at again on the scan. Where only a stroke is worn away, the sign is read as it was cut: [worn-signs.tsv](worn-signs.tsv). Where the print itself is wrong, the text keeps it, and a list says what is meant: [faults-of-the-print.tsv](faults-of-the-print.tsv).
+4. **Punctuated.** The punctuation is ours ([the brief](reading/brief-for-the-punctuation.md)); a program found the characters the same before and after.
+
+**The English.** How it was made, with the whole instruction, every change, and the test of the reading: [translation-20261228](translation-20261228/).
+
+## The files
+
+| File | Content |
+|---|---|
+| `passages.jsonl` | The whole book in its order, one paragraph a line: number in the PDF, chapter, kind, place in the print (volume, half-leaf, column), Chinese, English. `〔 〕` is small print; `‖` divides the rows and `\|` the cells of a table; `{825}` is a number in counting rods, `⟨1 2 3⟩` a row of small numbers; `[this edition: …]` is a remark of ours. A line with `board` names the board, square, or chart that stands there. |
+| `boards.jsonl` | The 118 counting boards, tables, lattices, and rods, cell by cell; `<` belongs to the cell on its left, `^` to the one above, `x¬` is struck out. |
+| `squares.jsonl`, `charts.jsonl` | The 23 squares and the 20 charts of circles: the numbers, the sums, and for the charts the places of the circles on the page and the groups that have the same sum. |
+| `wrong-numbers-in-the-boards.tsv` | The places in the boards where the print is wrong, with what is meant. |
+| `faults-of-the-print.tsv`, `worn-signs.tsv` | The two lists of the appendix. |
+| `glossary.tsv` | The technical words with their Korean reading, our English, and remarks. |
+| `quotations.tsv` | Sentences from old Chinese books that say what some of the words mean, in Chinese and English. |
+| `measures.tsv` | The measures that the book uses. |
+| `text/` | The print column by column, as typed and settled (`columns.txt`), and every later change of a reading (`changes.tsv`). |
+| `reading/` | What the readers of the print were told. |
+| `translation-20261228/` | How the English was made. |
+| `reader/` | The LaTeX of the book, for pdfLaTeX. The Chinese characters are drawn from `glyphs.tex`, so no font for them is needed. |
+| `programs/` | The programs of this book. The frame of the reader is that of our [Chinese mathematical classics](https://github.com/KokunoYumeto/chinese-mathematical-classics). |
+
+## Other works on the book
+
+- Jeong Hae-nam and Heo Min, *Gusuryak*, two volumes, Seoul: Kyowoo, 2006: a translation into Korean. It was not used here.
+- Ko-Wei Lih, [A Remarkable Euler Square before Euler](https://doi.org/10.4169/002557010X494805), *Mathematics Magazine* 83 (2010), 163–167.
+- Cho Hee-young, on the *Gusuryak* and the study of image and number, [*Korean Studies Quarterly* 40 (2017), 105–132](https://doi.org/10.25024/ksq.40.1.201703.105), in Korean.
+- [arXiv:1812.02202](https://arxiv.org/abs/1812.02202), on Choi's orthogonal Latin squares.
+- [Choi Seok-jeong](https://mathshistory.st-andrews.ac.uk/Biographies/Choi_Seok-jeong/) in the MacTutor History of Mathematics Archive.
+
+## To translate the book into another language
+
+Start from `passages.jsonl`. Make a glossary in your language from `glossary.tsv` and `quotations.tsv`, put it in place of ours in [the instruction](translation-20261228/instruction.txt), and change the name of the language there. Give the translator whole chapters, through a batch API if there is one. Then compare every passage with the Chinese, and every number with the calculation.
 
 ## Rights
-The work is in the public domain. What we have added is dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+The work is in the public domain. Where we hold rights in the AI-produced transcription, punctuation, translation, drawings, and typesetting, they are dedicated to the public domain under [CC0 1.0](LICENSE). The outlines in `reader/glyphs.tex` come from the fonts Noto Serif CJK (SIL Open Font License 1.1, whole text at the top of the file) and Jigmo (CC0). This edition is published for educational, non-profit purposes, and we claim no rights we do not hold. If you hold rights in this work and object to its publication here, please open an [issue](https://github.com/KokunoYumeto/gusuryak/issues) and we will take it down.
+
+Coordination: Floris Alderliefste. Corrections and better words are welcome, as an issue.
 
 ## 한국어
-최석정(崔錫鼎, 1646–1715)의 『구수략』(九數略, 1700년경) 전문을 국립중앙도서관 소장 목판본에서 옮겨 적은 것입니다. 아직 초고이며 영어 번역은 뒤에 올립니다. 잘못된 곳을 찾으시면 [이슈](https://github.com/KokunoYumeto/gusuryak/issues)로 알려 주십시오.
+
+최석정(崔錫鼎, 1646–1715)의 『구수략』(九數略, 1700년경) 전문을 국립중앙도서관 소장 목판본에서 옮겨 적고, 산대 그림과 표와 도형을 새로 그리고, 영어로 옮긴 판입니다. 모든 문제와 마방진은 다시 계산하여 확인했고, 목판이 닳아 획이 사라진 글자와 원본의 잘못은 따로 목록에 적었습니다. 읽기와 번역과 편집은 인공지능이 하였습니다. 잘못된 곳을 찾으시면 [이슈](https://github.com/KokunoYumeto/gusuryak/issues)로 알려 주십시오.
