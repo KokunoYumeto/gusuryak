@@ -1,12 +1,14 @@
 # 九數略 · *Gusuryak*, Outline of the Nine Numbers, by Choi Seok-jeong (about 1700)
 
-[PDF, Chinese and English](gusuryak-zh-en.pdf), 205 pages
+[PDF, Chinese and English](gusuryak-zh-en.pdf), 206 pages
 
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Choi_Seok-jeong_Gusuryak_original_and_English.epub) (EPUB, 0.6 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Choi_Seok-jeong_Gusuryak_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
-Choi Seok-jeong (최석정, 崔錫鼎, 1646–1715) was several times chief minister of Korea. In this book he goes through the whole of mathematics as it was known around him and puts it in one order, the order of the *Changes*: every calculation is a proportion of four numbers, and the four are sun, moon, stars, and the starless sky; three are given, and the fourth is hidden. Adding is yang, taking away is yin. From there he goes on to roots, right triangles, series, and equations. He tells how to lay out counting rods, how to write a multiplication on a lattice, how the abacus and Napier's strips work, and at the end he makes squares and circles of numbers, many of them his own.
+Choi Seok-jeong (최석정, 崔錫鼎, 1646–1715) was several times chief minister of Korea. In this book he goes through the whole of mathematics as it was known around him and puts it in one order, that of the four images of the *Changes*. He gives the methods four rates and compares them with sun, moon, stars, and the starless sky. In the usual case three are known and the fourth is sought; in other methods the fourth is their product, and in taking roots one is known and three are sought. Adding is yang, taking away is yin. From there he goes on to roots, right triangles, series, and equations. He tells how to lay out counting rods, how to write a multiplication on a lattice, how the abacus and Napier's strips work, and at the end he makes squares and circles of numbers, many of them his own.
 
-This is the whole book, in Chinese, in which learned books were written in Korea, and in English, with all its boards, tables, drawings, and charts. We know of no older English translation.
+This is the whole book, in Chinese, in which learned books were written in Korea, and in English, with all its boards, tables, drawings, and charts.
+
+**Earlier translations.** The whole book has been put into Korean, by Jeong Hae-nam and Heo Min (2006). Some charts of its last part are explained in English and Korean in [gusuryak-translation](https://github.com/gg582/gusuryak-translation), a project by gg582 (2026); we read those texts beside ours and beside the print. We know of no older English translation of the whole.
 
 Some places to begin with, by the numbers in the margin of the PDF:
 
@@ -14,7 +16,7 @@ Some places to begin with, by the numbers in the margin of the PDF:
 |---|---|
 | 25.65 | The square of nine by nine with two digits in every cell. Read by themselves the first digits form a Latin square, and so do the second digits, and no pair comes twice: a pair of orthogonal Latin squares, more than sixty years older than Euler's. Read as one number the cells form a magic square. |
 | 25.45 | Thirty numbers in the shape of a tortoise shell. Every hexagon has the sum 93. |
-| 13.1, 14.17 | Why every calculation belongs to one of the four images. |
+| 13.1, 14.17 | How he finds one of the four images in every calculation. |
 | 16.42 to 16.81 | Finding heights, distances, and depths with a pole, a mirror, and the measuring square of the Jesuits. At the end he shows where, as he sees it, the Western books put their numbers in the wrong order. |
 | 17.55 | One hol of silver that doubles every day for 64 days: 18,446,744,073,709,551,615. |
 | 17.106 | Oxen, sheep, and pigs, sold and bought: linear equations with negative numbers, in six diagrams. |

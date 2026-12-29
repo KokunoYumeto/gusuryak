@@ -75,7 +75,7 @@ def english(q):
 def text(w, n):
     import classics as C; esc = compare24.esc; T = compare24.TITLE['gusuryak']
     o = [r"\clearpage\Drop{voice}{0}{%s}" % T, r"\Banner{EDITORIAL APPENDIX \quad / \quad %d}{%s}" % (n, T),
-      r"\noindent We know of no older English translation of this book, not even of parts of it. Jeong Hae-nam and Heo Min put it into Korean (\emph{Gusuryak}, two volumes, Seoul: Kyowoo, 2006); their translation was not used here.\par",
+      r"\noindent We know of no older English translation of the whole book. For some of the magic squares and circles of the last part there is a public project on GitHub, \href{https://github.com/gg582/gusuryak-translation}{gusuryak-translation} by gg582 (2026), with explanations, transcriptions, and reconstructions of the charts in English and Korean. It has an English translation, made by way of Korean, of the words that stand here in \Go{u-gusuryak-025.46}{25.46}, on the chart in the shape of a tortoise shell. We learned of it when our English was finished, and nothing of it was used. Jeong Hae-nam and Heo Min put it into Korean (\emph{Gusuryak}, two volumes, Seoul: Kyowoo, 2006); their translation was not used here.\par",
       r"\Subhead{What the old books say about some of the words}", r"\noindent Choi Seok-jeong speaks in the words of the books that everybody around him knew by heart, above all those of the \emph{Changes} and of Shao Yong and Zhu Xi. The translator had these sentences in Chinese beside the text. Here they are with our English.\par"]
     for k, Q in quoted().items():
         go = ", ".join(r"\Go{u-%s}{%s}" % (u, '.'.join(C.label(u))) for u in places(w, k.split('；'))[:4]) if len(k) > 1 else ''
