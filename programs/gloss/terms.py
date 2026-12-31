@@ -111,7 +111,7 @@ G = [
  ('之分', 'fractions', ''),
  ('三之二/七之四', '2/3; 4/7', 'The denominator comes first: of three, two.'),
  ('整', 'whole number', ''),
- ('命分/約分/課分/合分/析分/通分/加分/减分/乗分/除分', 'naming, reducing, comparing, joining, splitting, converting, adding, subtracting, multiplying, dividing fractions', ''),
+ ('命分/約分/課分/合分/析分/通分/加分/减分/乗分/除分', 'naming, reducing, comparing, combining, splitting, converting, adding, subtracting, multiplying, dividing fractions', ''),
  ('互乗/互减', 'cross-multiply; take away in turn', ''),
  ('倒位', 'turned upside down', ''),
 ]),
